@@ -1,0 +1,3001 @@
+visit_id,patient_id,doctor_id,visit_date,visit_type,department
+1,276,11,8/30/2023,Follow-up,Emergency
+2,186,26,1/11/2024,Follow-up,Diabetes Clinic
+3,256,5,4/23/2024,Follow-up,General
+4,22,9,2/10/2024,Emergency,Diabetes Clinic
+5,130,26,11/24/2023,Routine Check,General
+6,315,28,6/7/2024,Follow-up,Diabetes Clinic
+7,370,27,12/29/2024,Routine Check,Emergency
+8,20,19,5/19/2025,Routine Check,Diabetes Clinic
+9,367,29,8/12/2024,Emergency,General
+10,239,9,4/19/2024,Emergency,General
+11,4,20,12/7/2024,Routine Check,General
+12,314,10,1/28/2025,Emergency,General
+13,224,12,6/23/2024,Follow-up,General
+14,465,11,12/30/2024,Emergency,Diabetes Clinic
+15,355,18,2/1/2024,Emergency,General
+16,165,1,3/14/2024,Emergency,General
+17,441,18,1/25/2025,Routine Check,General
+18,196,27,6/10/2024,Emergency,Diabetes Clinic
+19,26,25,8/24/2024,Routine Check,Diabetes Clinic
+20,194,2,7/18/2025,Emergency,General
+21,295,20,7/8/2024,Routine Check,Emergency
+22,386,1,12/19/2023,Routine Check,Diabetes Clinic
+23,71,11,2/19/2024,Emergency,General
+24,84,20,10/25/2024,Follow-up,Emergency
+25,175,12,4/11/2025,Emergency,General
+26,264,18,5/7/2025,Emergency,Emergency
+27,476,15,6/26/2024,Emergency,Diabetes Clinic
+28,197,8,9/22/2023,Follow-up,Diabetes Clinic
+29,142,19,3/2/2024,Follow-up,Diabetes Clinic
+30,168,7,4/11/2024,Emergency,Diabetes Clinic
+31,258,30,10/17/2023,Follow-up,General
+32,207,21,10/15/2023,Routine Check,Diabetes Clinic
+33,136,11,11/28/2023,Emergency,General
+34,124,8,4/10/2025,Follow-up,Emergency
+35,260,27,4/29/2025,Routine Check,Emergency
+36,168,28,5/19/2024,Emergency,General
+37,17,8,12/28/2023,Emergency,Emergency
+38,134,30,3/5/2024,Routine Check,Emergency
+39,455,17,5/14/2024,Follow-up,Diabetes Clinic
+40,190,24,5/11/2025,Emergency,Emergency
+41,141,20,6/27/2024,Follow-up,Diabetes Clinic
+42,151,18,4/27/2024,Routine Check,Diabetes Clinic
+43,86,13,10/14/2024,Follow-up,General
+44,467,18,7/25/2024,Emergency,Diabetes Clinic
+45,104,10,2/26/2025,Routine Check,Emergency
+46,306,25,7/29/2024,Routine Check,Emergency
+47,435,8,10/20/2024,Emergency,Diabetes Clinic
+48,16,8,11/10/2023,Routine Check,Emergency
+49,264,16,4/21/2024,Follow-up,Diabetes Clinic
+50,413,14,6/19/2024,Emergency,General
+51,151,12,11/10/2024,Routine Check,Diabetes Clinic
+52,324,2,6/19/2025,Follow-up,Emergency
+53,497,22,8/13/2023,Follow-up,Emergency
+54,151,27,8/25/2023,Follow-up,Emergency
+55,207,4,12/24/2023,Follow-up,Emergency
+56,435,28,9/20/2023,Follow-up,Emergency
+57,268,2,4/2/2024,Routine Check,General
+58,459,20,11/29/2024,Follow-up,Emergency
+59,268,26,8/27/2023,Emergency,Emergency
+60,185,30,12/15/2023,Routine Check,General
+61,21,16,5/15/2024,Routine Check,Diabetes Clinic
+62,120,12,3/18/2025,Emergency,Diabetes Clinic
+63,304,1,5/6/2024,Emergency,Emergency
+64,431,20,6/24/2025,Follow-up,General
+65,91,8,3/15/2025,Routine Check,General
+66,288,24,12/6/2024,Follow-up,Diabetes Clinic
+67,25,30,3/17/2024,Follow-up,Emergency
+68,387,28,3/21/2025,Routine Check,General
+69,309,28,8/9/2024,Routine Check,General
+70,426,17,6/18/2024,Follow-up,General
+71,323,10,12/26/2023,Follow-up,Emergency
+72,177,9,10/3/2023,Follow-up,Emergency
+73,105,27,6/17/2024,Emergency,Emergency
+74,201,10,5/28/2025,Emergency,Diabetes Clinic
+75,107,12,7/12/2025,Routine Check,Emergency
+76,321,24,2/3/2024,Routine Check,General
+77,357,28,12/9/2023,Emergency,General
+78,29,27,1/15/2024,Follow-up,General
+79,36,29,5/4/2025,Routine Check,General
+80,363,2,11/16/2023,Follow-up,General
+81,119,3,6/25/2024,Follow-up,Emergency
+82,384,27,2/24/2024,Follow-up,Emergency
+83,427,29,7/19/2025,Routine Check,General
+84,123,5,7/25/2025,Emergency,General
+85,124,12,8/2/2025,Routine Check,Emergency
+86,14,25,2/14/2025,Routine Check,Diabetes Clinic
+87,257,20,9/29/2023,Follow-up,General
+88,136,14,11/27/2023,Emergency,Diabetes Clinic
+89,15,30,6/6/2025,Follow-up,General
+90,354,30,1/3/2025,Follow-up,Emergency
+91,309,22,6/29/2025,Routine Check,Diabetes Clinic
+92,91,21,2/27/2025,Follow-up,Emergency
+93,407,1,9/3/2024,Emergency,General
+94,284,21,1/17/2024,Routine Check,General
+95,324,21,2/10/2024,Emergency,Emergency
+96,170,20,11/24/2023,Routine Check,General
+97,177,4,10/30/2023,Follow-up,Emergency
+98,364,30,12/7/2023,Emergency,Diabetes Clinic
+99,355,21,11/16/2023,Follow-up,General
+100,445,7,8/31/2023,Follow-up,Diabetes Clinic
+101,182,23,2/14/2024,Follow-up,Diabetes Clinic
+102,419,28,12/13/2023,Follow-up,Diabetes Clinic
+103,238,21,9/18/2024,Emergency,Diabetes Clinic
+104,332,9,12/15/2024,Follow-up,General
+105,135,13,5/1/2024,Emergency,Emergency
+106,127,15,8/6/2023,Emergency,General
+107,425,26,7/12/2024,Follow-up,General
+108,143,2,12/19/2024,Emergency,General
+109,92,26,8/25/2024,Routine Check,General
+110,11,18,9/18/2023,Follow-up,General
+111,336,9,6/2/2025,Routine Check,Diabetes Clinic
+112,362,22,7/9/2025,Emergency,General
+113,213,23,4/20/2024,Emergency,General
+114,497,15,12/5/2023,Emergency,Emergency
+115,140,15,3/8/2025,Emergency,General
+116,372,9,4/5/2025,Routine Check,Diabetes Clinic
+117,312,6,2/4/2025,Follow-up,General
+118,84,9,5/7/2024,Routine Check,Diabetes Clinic
+119,108,6,2/10/2024,Routine Check,Emergency
+120,305,3,11/30/2024,Routine Check,Emergency
+121,94,19,9/13/2023,Emergency,General
+122,386,1,12/2/2023,Routine Check,General
+123,57,29,2/19/2024,Follow-up,Emergency
+124,277,6,12/2/2023,Follow-up,Diabetes Clinic
+125,159,11,5/14/2025,Routine Check,General
+126,64,15,8/18/2023,Routine Check,General
+127,10,17,10/29/2023,Follow-up,Emergency
+128,14,24,5/22/2025,Follow-up,Diabetes Clinic
+129,318,23,7/17/2025,Routine Check,Diabetes Clinic
+130,401,30,3/4/2024,Emergency,Emergency
+131,159,5,4/7/2025,Routine Check,Emergency
+132,269,20,5/12/2025,Routine Check,General
+133,23,23,9/13/2023,Follow-up,Diabetes Clinic
+134,424,27,12/17/2023,Emergency,General
+135,304,7,9/22/2023,Follow-up,General
+136,209,20,4/4/2024,Emergency,Emergency
+137,114,21,7/16/2024,Follow-up,General
+138,472,15,9/13/2023,Routine Check,Emergency
+139,481,23,3/12/2025,Emergency,Diabetes Clinic
+140,9,1,10/2/2024,Routine Check,Emergency
+141,54,30,6/9/2024,Follow-up,Emergency
+142,97,21,9/28/2024,Follow-up,Emergency
+143,463,21,7/2/2024,Emergency,General
+144,282,8,4/27/2025,Emergency,General
+145,117,21,8/24/2023,Emergency,Emergency
+146,329,10,5/18/2024,Routine Check,Diabetes Clinic
+147,481,4,5/21/2025,Follow-up,General
+148,136,21,9/15/2024,Emergency,Emergency
+149,441,28,7/22/2025,Follow-up,Diabetes Clinic
+150,88,22,3/11/2025,Emergency,Diabetes Clinic
+151,128,7,10/1/2023,Emergency,General
+152,17,29,11/4/2024,Follow-up,Diabetes Clinic
+153,155,23,1/4/2024,Routine Check,General
+154,455,23,8/21/2023,Follow-up,General
+155,180,23,11/11/2023,Emergency,General
+156,372,4,5/12/2024,Routine Check,General
+157,206,19,11/18/2024,Routine Check,General
+158,276,1,3/27/2024,Emergency,General
+159,54,28,10/31/2024,Routine Check,Diabetes Clinic
+160,47,14,2/20/2025,Routine Check,General
+161,314,12,6/28/2024,Follow-up,Diabetes Clinic
+162,207,13,9/5/2024,Follow-up,General
+163,226,10,3/31/2024,Emergency,Emergency
+164,412,17,4/27/2024,Emergency,Emergency
+165,144,10,5/15/2024,Follow-up,General
+166,383,29,7/9/2024,Emergency,Emergency
+167,2,24,12/4/2024,Routine Check,General
+168,459,4,5/6/2024,Follow-up,Emergency
+169,58,21,8/18/2023,Emergency,Diabetes Clinic
+170,157,17,8/2/2025,Emergency,General
+171,180,11,12/2/2023,Follow-up,Diabetes Clinic
+172,160,16,10/2/2024,Routine Check,Emergency
+173,183,2,5/11/2025,Emergency,General
+174,323,2,8/10/2023,Emergency,General
+175,252,17,11/17/2024,Routine Check,General
+176,16,22,9/2/2023,Follow-up,General
+177,426,1,5/1/2024,Routine Check,Emergency
+178,152,27,2/1/2024,Follow-up,General
+179,89,21,11/22/2024,Emergency,Diabetes Clinic
+180,260,5,7/15/2025,Emergency,Emergency
+181,158,22,5/25/2025,Follow-up,Emergency
+182,95,9,4/18/2025,Emergency,Diabetes Clinic
+183,2,29,11/19/2023,Emergency,Diabetes Clinic
+184,108,20,3/1/2025,Routine Check,Diabetes Clinic
+185,350,14,8/12/2024,Routine Check,Emergency
+186,135,12,6/4/2025,Follow-up,Diabetes Clinic
+187,279,21,11/12/2024,Follow-up,General
+188,416,12,4/26/2024,Emergency,General
+189,129,12,6/10/2024,Routine Check,Emergency
+190,370,4,7/18/2025,Emergency,Diabetes Clinic
+191,458,9,3/22/2024,Routine Check,General
+192,492,4,4/25/2025,Follow-up,Diabetes Clinic
+193,423,9,3/2/2024,Emergency,General
+194,411,26,2/6/2024,Routine Check,Emergency
+195,19,20,6/7/2025,Follow-up,Diabetes Clinic
+196,234,9,3/29/2024,Routine Check,General
+197,178,18,4/22/2025,Follow-up,Emergency
+198,367,7,7/29/2025,Emergency,Diabetes Clinic
+199,328,25,9/19/2023,Routine Check,Emergency
+200,38,6,5/19/2024,Routine Check,Emergency
+201,75,6,12/14/2024,Emergency,Emergency
+202,418,21,6/30/2025,Emergency,General
+203,159,13,8/21/2024,Follow-up,General
+204,424,27,2/2/2025,Follow-up,Diabetes Clinic
+205,177,13,6/16/2025,Routine Check,General
+206,276,24,8/20/2024,Emergency,Diabetes Clinic
+207,349,24,2/9/2024,Follow-up,General
+208,45,13,8/26/2024,Follow-up,Emergency
+209,424,4,8/21/2024,Follow-up,Emergency
+210,120,5,4/5/2025,Routine Check,Emergency
+211,447,27,9/16/2024,Emergency,Diabetes Clinic
+212,406,11,9/3/2023,Emergency,General
+213,122,26,12/4/2023,Follow-up,Diabetes Clinic
+214,349,1,12/9/2023,Emergency,Diabetes Clinic
+215,450,3,3/21/2024,Follow-up,General
+216,389,20,3/6/2025,Follow-up,Emergency
+217,477,20,1/22/2025,Emergency,General
+218,59,15,3/11/2024,Emergency,General
+219,72,8,2/16/2024,Routine Check,Emergency
+220,95,17,9/26/2023,Follow-up,Emergency
+221,429,1,11/4/2023,Routine Check,Diabetes Clinic
+222,368,3,3/10/2025,Routine Check,Diabetes Clinic
+223,187,30,3/11/2025,Follow-up,Diabetes Clinic
+224,452,7,3/21/2024,Emergency,General
+225,306,13,3/29/2025,Follow-up,General
+226,179,23,2/24/2024,Routine Check,Emergency
+227,226,18,8/5/2023,Follow-up,Emergency
+228,211,30,2/9/2025,Follow-up,Diabetes Clinic
+229,441,30,12/9/2023,Routine Check,Emergency
+230,344,28,1/19/2024,Routine Check,Diabetes Clinic
+231,228,27,5/25/2025,Follow-up,Diabetes Clinic
+232,418,26,2/1/2025,Follow-up,General
+233,73,30,10/23/2023,Routine Check,Diabetes Clinic
+234,21,6,5/17/2024,Follow-up,Emergency
+235,103,3,12/22/2024,Emergency,General
+236,172,22,9/19/2023,Emergency,Emergency
+237,439,7,3/26/2024,Routine Check,Diabetes Clinic
+238,118,2,6/27/2025,Follow-up,Emergency
+239,29,9,8/17/2024,Follow-up,General
+240,45,6,11/12/2024,Routine Check,General
+241,175,13,9/23/2024,Emergency,Emergency
+242,341,16,1/15/2024,Emergency,General
+243,394,6,9/23/2024,Emergency,Diabetes Clinic
+244,256,5,1/16/2025,Emergency,Diabetes Clinic
+245,169,15,2/17/2024,Emergency,Diabetes Clinic
+246,387,18,9/20/2024,Emergency,Emergency
+247,184,20,11/2/2023,Emergency,Diabetes Clinic
+248,367,27,11/19/2023,Emergency,Emergency
+249,439,4,8/8/2023,Follow-up,Emergency
+250,173,20,3/12/2025,Routine Check,General
+251,268,13,1/13/2025,Follow-up,Diabetes Clinic
+252,26,12,12/14/2024,Follow-up,Emergency
+253,108,4,4/2/2025,Routine Check,Emergency
+254,71,1,9/18/2023,Follow-up,General
+255,416,12,7/3/2025,Routine Check,Diabetes Clinic
+256,181,13,8/16/2024,Follow-up,Diabetes Clinic
+257,242,15,10/12/2024,Routine Check,Emergency
+258,35,1,11/18/2024,Emergency,Emergency
+259,466,26,1/25/2025,Follow-up,Diabetes Clinic
+260,264,17,6/9/2025,Routine Check,Diabetes Clinic
+261,108,29,12/4/2024,Emergency,Diabetes Clinic
+262,72,6,5/9/2025,Routine Check,Emergency
+263,435,8,11/24/2023,Emergency,General
+264,477,8,10/5/2024,Routine Check,General
+265,448,8,8/30/2024,Routine Check,General
+266,454,14,10/29/2024,Follow-up,Diabetes Clinic
+267,144,7,5/17/2024,Routine Check,Diabetes Clinic
+268,58,28,3/24/2025,Routine Check,Emergency
+269,55,19,2/28/2024,Routine Check,Emergency
+270,80,17,8/28/2023,Emergency,General
+271,117,9,2/12/2024,Emergency,Diabetes Clinic
+272,328,24,8/2/2024,Routine Check,Diabetes Clinic
+273,498,25,7/19/2025,Emergency,General
+274,85,16,4/23/2025,Routine Check,Emergency
+275,50,20,8/20/2024,Emergency,General
+276,223,22,3/23/2024,Routine Check,General
+277,136,7,10/9/2024,Emergency,General
+278,82,18,10/20/2023,Routine Check,General
+279,328,10,4/17/2025,Emergency,Diabetes Clinic
+280,496,15,11/7/2023,Routine Check,Diabetes Clinic
+281,74,20,10/5/2024,Emergency,Diabetes Clinic
+282,234,29,10/6/2023,Follow-up,General
+283,109,10,12/20/2023,Emergency,Diabetes Clinic
+284,469,15,3/16/2025,Follow-up,Emergency
+285,74,4,4/21/2024,Routine Check,General
+286,376,27,4/23/2025,Emergency,Diabetes Clinic
+287,386,28,9/23/2024,Emergency,Diabetes Clinic
+288,21,4,4/13/2025,Follow-up,Diabetes Clinic
+289,349,30,4/7/2025,Follow-up,Diabetes Clinic
+290,470,19,4/26/2024,Emergency,Emergency
+291,258,11,4/7/2024,Emergency,Emergency
+292,169,3,7/13/2024,Routine Check,General
+293,1,5,7/3/2025,Emergency,General
+294,340,26,11/10/2024,Follow-up,Emergency
+295,61,21,10/7/2023,Emergency,General
+296,162,27,6/4/2024,Follow-up,Diabetes Clinic
+297,206,9,11/1/2024,Follow-up,General
+298,271,6,5/8/2025,Emergency,General
+299,439,21,4/12/2024,Emergency,Emergency
+300,193,9,11/25/2024,Emergency,General
+301,305,2,12/9/2024,Follow-up,General
+302,466,22,11/9/2024,Follow-up,Emergency
+303,184,14,8/3/2024,Routine Check,Diabetes Clinic
+304,399,12,1/28/2025,Emergency,Emergency
+305,403,5,6/30/2024,Emergency,General
+306,417,17,9/28/2023,Routine Check,Emergency
+307,317,13,9/24/2024,Routine Check,General
+308,448,23,12/26/2024,Emergency,General
+309,493,3,1/17/2024,Follow-up,General
+310,107,24,12/10/2023,Routine Check,Emergency
+311,404,5,3/21/2024,Routine Check,Diabetes Clinic
+312,479,21,4/29/2025,Routine Check,General
+313,18,10,3/13/2025,Follow-up,Diabetes Clinic
+314,75,23,9/26/2024,Routine Check,General
+315,496,13,3/31/2025,Emergency,Diabetes Clinic
+316,378,12,2/18/2025,Routine Check,General
+317,392,27,4/10/2025,Routine Check,General
+318,315,26,4/19/2025,Follow-up,Emergency
+319,183,16,8/15/2023,Follow-up,Emergency
+320,378,3,5/1/2025,Emergency,Diabetes Clinic
+321,344,30,11/17/2024,Emergency,Emergency
+322,449,28,4/25/2024,Emergency,Diabetes Clinic
+323,500,6,1/26/2025,Emergency,General
+324,382,12,11/2/2023,Follow-up,Diabetes Clinic
+325,142,3,11/3/2024,Routine Check,Emergency
+326,146,28,2/28/2025,Follow-up,Diabetes Clinic
+327,422,19,4/11/2025,Emergency,Diabetes Clinic
+328,437,21,2/2/2025,Follow-up,Emergency
+329,326,21,10/24/2024,Emergency,General
+330,439,29,7/21/2025,Routine Check,General
+331,227,21,2/26/2024,Follow-up,General
+332,107,27,5/23/2025,Follow-up,Diabetes Clinic
+333,195,20,2/19/2025,Follow-up,Diabetes Clinic
+334,128,29,4/28/2025,Emergency,General
+335,268,3,9/3/2023,Follow-up,Emergency
+336,466,28,2/23/2024,Routine Check,Emergency
+337,223,22,7/11/2024,Emergency,Emergency
+338,457,6,9/14/2023,Routine Check,Emergency
+339,292,1,10/12/2024,Emergency,General
+340,125,27,1/14/2025,Routine Check,General
+341,52,30,9/17/2024,Routine Check,Emergency
+342,334,5,1/21/2024,Routine Check,Emergency
+343,72,3,9/21/2024,Routine Check,Diabetes Clinic
+344,355,24,1/24/2025,Emergency,Emergency
+345,343,14,10/8/2023,Routine Check,General
+346,95,25,7/17/2025,Follow-up,General
+347,107,20,1/22/2025,Follow-up,General
+348,378,18,1/18/2024,Emergency,Diabetes Clinic
+349,475,7,6/15/2024,Follow-up,Diabetes Clinic
+350,63,12,11/29/2023,Emergency,General
+351,250,3,6/25/2025,Follow-up,Emergency
+352,420,20,7/18/2025,Routine Check,General
+353,124,4,2/21/2024,Routine Check,Diabetes Clinic
+354,409,1,8/11/2023,Emergency,Diabetes Clinic
+355,253,3,11/2/2023,Follow-up,General
+356,241,18,12/31/2024,Follow-up,Emergency
+357,490,28,7/17/2025,Follow-up,General
+358,113,14,8/4/2025,Emergency,Diabetes Clinic
+359,396,8,10/8/2023,Follow-up,General
+360,261,11,10/27/2024,Routine Check,Emergency
+361,414,5,3/22/2025,Emergency,Diabetes Clinic
+362,471,22,6/28/2024,Follow-up,Emergency
+363,493,6,10/18/2024,Emergency,General
+364,315,27,4/27/2025,Routine Check,Emergency
+365,454,11,9/23/2023,Emergency,Emergency
+366,298,24,10/16/2024,Follow-up,Emergency
+367,89,23,5/4/2024,Emergency,Emergency
+368,165,15,7/11/2024,Routine Check,Diabetes Clinic
+369,415,29,12/29/2024,Routine Check,Diabetes Clinic
+370,204,28,11/9/2023,Follow-up,Emergency
+371,394,8,6/15/2025,Routine Check,Diabetes Clinic
+372,206,18,2/14/2024,Emergency,Emergency
+373,115,8,1/14/2025,Routine Check,Emergency
+374,274,8,9/30/2024,Emergency,General
+375,123,29,1/10/2024,Emergency,General
+376,296,17,10/29/2024,Emergency,Diabetes Clinic
+377,266,7,10/15/2023,Emergency,General
+378,380,3,11/19/2024,Follow-up,Diabetes Clinic
+379,106,30,4/5/2025,Routine Check,Diabetes Clinic
+380,317,4,10/30/2024,Routine Check,Diabetes Clinic
+381,126,16,5/23/2025,Routine Check,Emergency
+382,441,25,12/28/2023,Routine Check,Diabetes Clinic
+383,21,6,1/12/2025,Routine Check,Emergency
+384,318,28,3/14/2025,Emergency,Emergency
+385,211,13,6/29/2024,Emergency,Emergency
+386,384,9,9/24/2023,Emergency,Emergency
+387,313,11,5/6/2024,Emergency,General
+388,149,29,7/7/2024,Follow-up,Emergency
+389,148,11,7/20/2024,Emergency,General
+390,176,20,2/14/2025,Follow-up,Diabetes Clinic
+391,320,15,1/10/2025,Emergency,Emergency
+392,251,30,8/22/2024,Follow-up,Emergency
+393,317,21,11/19/2024,Emergency,Emergency
+394,383,10,2/4/2025,Follow-up,Diabetes Clinic
+395,427,13,12/1/2023,Follow-up,Emergency
+396,408,6,4/13/2025,Routine Check,Emergency
+397,337,14,12/9/2023,Emergency,Diabetes Clinic
+398,56,29,3/6/2024,Routine Check,General
+399,386,5,10/31/2023,Routine Check,General
+400,425,13,5/1/2024,Routine Check,Emergency
+401,159,21,6/27/2024,Routine Check,Emergency
+402,357,21,10/22/2023,Emergency,General
+403,326,10,8/3/2025,Routine Check,Diabetes Clinic
+404,109,28,9/4/2023,Follow-up,Emergency
+405,49,9,3/9/2024,Routine Check,Emergency
+406,175,26,4/27/2025,Emergency,Emergency
+407,12,5,11/28/2024,Routine Check,Diabetes Clinic
+408,338,5,9/11/2024,Emergency,Emergency
+409,332,3,5/9/2025,Emergency,General
+410,163,27,1/22/2025,Emergency,General
+411,42,9,11/19/2023,Follow-up,Emergency
+412,86,12,6/16/2024,Follow-up,Emergency
+413,274,18,9/2/2023,Follow-up,General
+414,117,2,5/5/2024,Emergency,Diabetes Clinic
+415,283,10,9/1/2023,Follow-up,Diabetes Clinic
+416,118,17,6/27/2024,Routine Check,Emergency
+417,477,25,1/27/2024,Emergency,Emergency
+418,427,21,11/3/2023,Routine Check,Diabetes Clinic
+419,462,8,7/7/2024,Emergency,Emergency
+420,409,1,12/9/2023,Follow-up,Emergency
+421,311,20,6/4/2024,Follow-up,General
+422,345,27,10/20/2023,Follow-up,Emergency
+423,303,24,2/17/2024,Follow-up,General
+424,129,22,1/20/2024,Emergency,General
+425,43,19,2/24/2024,Emergency,General
+426,119,18,7/20/2025,Emergency,Emergency
+427,283,9,10/11/2023,Follow-up,General
+428,373,10,4/27/2024,Routine Check,Diabetes Clinic
+429,8,26,9/21/2024,Follow-up,General
+430,435,11,2/27/2024,Routine Check,General
+431,490,9,1/18/2025,Routine Check,Emergency
+432,272,30,8/18/2023,Follow-up,Emergency
+433,228,27,4/28/2025,Emergency,General
+434,402,10,11/22/2023,Routine Check,Emergency
+435,407,23,8/16/2023,Follow-up,Diabetes Clinic
+436,85,7,12/29/2024,Routine Check,Emergency
+437,385,7,9/27/2024,Routine Check,Diabetes Clinic
+438,352,14,10/18/2023,Routine Check,Diabetes Clinic
+439,421,8,6/22/2025,Routine Check,Emergency
+440,322,3,4/22/2025,Follow-up,Emergency
+441,462,14,9/25/2023,Follow-up,Emergency
+442,149,14,1/30/2024,Follow-up,General
+443,192,7,11/28/2023,Follow-up,Emergency
+444,414,19,8/16/2023,Routine Check,Diabetes Clinic
+445,203,7,2/7/2024,Emergency,Emergency
+446,243,23,4/15/2024,Routine Check,Emergency
+447,5,26,9/11/2024,Follow-up,Emergency
+448,425,26,11/19/2023,Routine Check,Diabetes Clinic
+449,106,24,11/19/2024,Follow-up,Diabetes Clinic
+450,71,26,12/30/2023,Routine Check,Emergency
+451,216,14,10/11/2024,Follow-up,Diabetes Clinic
+452,418,5,9/12/2024,Routine Check,General
+453,292,1,5/15/2025,Emergency,Diabetes Clinic
+454,389,21,2/22/2025,Emergency,Diabetes Clinic
+455,423,12,2/17/2024,Routine Check,Emergency
+456,237,27,8/6/2023,Follow-up,General
+457,164,30,11/7/2024,Follow-up,General
+458,475,5,1/15/2024,Routine Check,General
+459,378,30,2/13/2025,Emergency,General
+460,388,8,12/21/2023,Routine Check,Diabetes Clinic
+461,307,24,11/16/2024,Routine Check,General
+462,167,21,2/18/2025,Routine Check,Emergency
+463,466,16,7/18/2025,Emergency,Diabetes Clinic
+464,303,19,5/31/2025,Follow-up,Diabetes Clinic
+465,353,16,6/30/2025,Emergency,General
+466,61,22,7/29/2025,Follow-up,General
+467,183,14,4/10/2025,Routine Check,General
+468,421,28,3/4/2025,Follow-up,Diabetes Clinic
+469,330,18,9/11/2023,Routine Check,Emergency
+470,260,22,1/3/2024,Emergency,Diabetes Clinic
+471,23,17,4/8/2025,Routine Check,Diabetes Clinic
+472,273,2,6/24/2024,Routine Check,Emergency
+473,204,2,12/24/2024,Follow-up,Emergency
+474,353,24,1/19/2025,Emergency,Emergency
+475,54,8,2/3/2024,Follow-up,Diabetes Clinic
+476,97,24,5/31/2025,Follow-up,General
+477,467,17,1/25/2025,Follow-up,Diabetes Clinic
+478,382,16,1/24/2024,Follow-up,General
+479,397,20,7/8/2024,Emergency,General
+480,388,24,8/10/2024,Follow-up,Emergency
+481,318,14,1/13/2025,Follow-up,General
+482,376,18,8/22/2024,Follow-up,Diabetes Clinic
+483,241,24,11/25/2023,Routine Check,General
+484,27,26,1/21/2025,Routine Check,General
+485,66,10,4/2/2025,Routine Check,General
+486,296,23,7/8/2025,Routine Check,Emergency
+487,249,27,5/11/2024,Follow-up,Diabetes Clinic
+488,9,6,2/25/2024,Routine Check,General
+489,271,21,4/22/2024,Routine Check,Diabetes Clinic
+490,452,4,10/9/2024,Routine Check,Emergency
+491,360,18,11/10/2024,Routine Check,Diabetes Clinic
+492,126,12,1/27/2025,Routine Check,Emergency
+493,487,27,11/30/2023,Routine Check,Emergency
+494,205,21,8/21/2024,Routine Check,Diabetes Clinic
+495,356,18,11/2/2023,Follow-up,Emergency
+496,137,19,3/7/2024,Routine Check,Emergency
+497,315,9,6/14/2025,Emergency,Emergency
+498,364,12,12/13/2024,Follow-up,General
+499,39,19,4/4/2025,Routine Check,Emergency
+500,234,8,9/28/2023,Emergency,General
+501,346,24,2/21/2024,Routine Check,Diabetes Clinic
+502,456,29,7/9/2024,Routine Check,General
+503,429,24,8/28/2023,Emergency,General
+504,106,11,1/28/2024,Emergency,Diabetes Clinic
+505,165,24,1/31/2024,Routine Check,Emergency
+506,212,14,8/13/2024,Emergency,General
+507,495,3,7/15/2025,Follow-up,Diabetes Clinic
+508,337,28,7/27/2024,Emergency,Diabetes Clinic
+509,437,9,10/12/2024,Follow-up,Diabetes Clinic
+510,180,1,5/9/2024,Emergency,General
+511,310,26,10/19/2024,Routine Check,Diabetes Clinic
+512,430,29,12/12/2023,Emergency,Emergency
+513,497,25,10/29/2024,Follow-up,Emergency
+514,320,4,2/27/2024,Routine Check,Diabetes Clinic
+515,387,8,8/1/2024,Follow-up,General
+516,395,27,12/28/2024,Routine Check,Diabetes Clinic
+517,409,30,5/28/2024,Emergency,General
+518,48,22,12/22/2023,Follow-up,Diabetes Clinic
+519,375,14,5/23/2024,Follow-up,Emergency
+520,201,1,1/27/2025,Follow-up,Emergency
+521,17,19,12/25/2023,Emergency,Emergency
+522,497,27,5/12/2025,Follow-up,General
+523,107,15,7/3/2024,Routine Check,Diabetes Clinic
+524,218,20,10/2/2023,Follow-up,General
+525,76,28,12/31/2024,Emergency,General
+526,276,14,11/23/2024,Emergency,Diabetes Clinic
+527,196,17,6/12/2024,Emergency,Diabetes Clinic
+528,213,23,8/15/2023,Emergency,Emergency
+529,232,19,5/18/2025,Routine Check,General
+530,166,9,12/24/2024,Routine Check,Emergency
+531,38,25,6/3/2024,Routine Check,Diabetes Clinic
+532,414,26,1/21/2024,Follow-up,General
+533,372,5,9/4/2024,Emergency,Emergency
+534,363,23,8/27/2023,Follow-up,Emergency
+535,200,9,4/23/2025,Follow-up,Diabetes Clinic
+536,317,20,10/8/2023,Follow-up,General
+537,356,7,2/29/2024,Routine Check,General
+538,84,14,9/1/2024,Routine Check,Emergency
+539,171,1,6/9/2024,Routine Check,General
+540,140,13,4/1/2025,Routine Check,General
+541,320,22,10/28/2023,Routine Check,Diabetes Clinic
+542,387,18,1/17/2025,Follow-up,Diabetes Clinic
+543,361,18,10/2/2023,Routine Check,Diabetes Clinic
+544,308,6,3/4/2024,Follow-up,Diabetes Clinic
+545,295,7,2/11/2025,Routine Check,General
+546,159,14,4/25/2025,Emergency,General
+547,156,6,2/4/2025,Emergency,General
+548,424,4,10/23/2023,Emergency,Emergency
+549,205,22,1/23/2024,Emergency,General
+550,15,16,6/9/2025,Emergency,Diabetes Clinic
+551,159,24,9/15/2023,Routine Check,Emergency
+552,482,20,10/1/2024,Follow-up,Emergency
+553,144,19,7/29/2024,Routine Check,Emergency
+554,218,29,7/5/2025,Follow-up,Emergency
+555,202,26,9/15/2023,Follow-up,Emergency
+556,33,17,6/26/2025,Emergency,Emergency
+557,204,26,11/10/2024,Routine Check,Diabetes Clinic
+558,288,14,9/13/2023,Routine Check,Diabetes Clinic
+559,211,9,1/10/2024,Follow-up,General
+560,233,18,9/25/2023,Follow-up,Emergency
+561,423,11,6/8/2025,Routine Check,Emergency
+562,310,21,4/30/2024,Emergency,Diabetes Clinic
+563,31,20,8/21/2023,Emergency,General
+564,282,1,8/11/2023,Emergency,Diabetes Clinic
+565,440,22,7/25/2024,Routine Check,Diabetes Clinic
+566,344,24,6/9/2025,Routine Check,Emergency
+567,427,6,10/19/2024,Follow-up,Diabetes Clinic
+568,253,12,1/17/2025,Follow-up,Emergency
+569,473,27,5/1/2025,Emergency,General
+570,91,15,10/25/2023,Routine Check,Emergency
+571,391,1,4/6/2024,Routine Check,General
+572,494,10,1/16/2025,Routine Check,Diabetes Clinic
+573,132,8,4/20/2025,Emergency,Emergency
+574,459,18,6/29/2024,Follow-up,Diabetes Clinic
+575,219,20,5/29/2024,Routine Check,Emergency
+576,475,6,6/11/2025,Emergency,General
+577,137,28,8/29/2024,Routine Check,Diabetes Clinic
+578,142,8,7/13/2024,Emergency,Diabetes Clinic
+579,123,3,1/2/2024,Emergency,General
+580,231,3,1/28/2024,Emergency,Diabetes Clinic
+581,441,4,2/4/2024,Routine Check,Diabetes Clinic
+582,63,9,6/21/2024,Follow-up,Emergency
+583,156,26,1/6/2025,Follow-up,Emergency
+584,74,18,10/11/2024,Emergency,General
+585,76,12,5/7/2025,Follow-up,Emergency
+586,84,16,1/27/2025,Routine Check,General
+587,157,29,12/18/2024,Routine Check,General
+588,134,27,3/10/2025,Routine Check,Diabetes Clinic
+589,144,12,8/28/2023,Follow-up,Diabetes Clinic
+590,376,30,12/25/2024,Follow-up,Emergency
+591,53,2,7/13/2024,Routine Check,General
+592,321,21,11/27/2023,Routine Check,Diabetes Clinic
+593,115,17,11/19/2023,Routine Check,Emergency
+594,349,20,11/1/2024,Emergency,Emergency
+595,342,14,5/24/2024,Routine Check,Emergency
+596,246,2,9/5/2024,Follow-up,Diabetes Clinic
+597,447,13,8/29/2023,Follow-up,General
+598,417,7,3/19/2025,Emergency,Diabetes Clinic
+599,188,28,1/22/2025,Follow-up,Diabetes Clinic
+600,372,18,4/7/2024,Routine Check,Emergency
+601,239,30,7/2/2024,Routine Check,Emergency
+602,34,9,10/4/2024,Emergency,General
+603,364,16,4/7/2024,Routine Check,Emergency
+604,434,15,3/5/2025,Emergency,General
+605,424,1,5/23/2025,Routine Check,Emergency
+606,338,28,11/18/2023,Emergency,Emergency
+607,371,15,5/7/2024,Emergency,General
+608,334,18,7/17/2025,Follow-up,General
+609,375,24,9/3/2023,Routine Check,Diabetes Clinic
+610,344,22,11/2/2023,Routine Check,Emergency
+611,153,22,11/28/2023,Routine Check,Emergency
+612,378,9,6/24/2024,Routine Check,Emergency
+613,390,25,12/18/2023,Routine Check,Emergency
+614,68,10,8/18/2024,Emergency,General
+615,132,16,8/1/2025,Follow-up,Diabetes Clinic
+616,382,8,9/8/2023,Emergency,Emergency
+617,151,30,1/16/2024,Emergency,Emergency
+618,115,26,2/12/2024,Emergency,Emergency
+619,427,6,9/18/2023,Follow-up,Diabetes Clinic
+620,301,16,6/14/2025,Routine Check,General
+621,282,2,12/28/2024,Follow-up,Emergency
+622,226,9,12/19/2023,Emergency,Emergency
+623,294,9,2/26/2024,Emergency,General
+624,256,7,3/1/2024,Emergency,General
+625,455,30,11/25/2024,Emergency,Emergency
+626,487,3,3/18/2025,Emergency,Emergency
+627,356,23,7/2/2025,Follow-up,Diabetes Clinic
+628,171,23,4/6/2024,Routine Check,Diabetes Clinic
+629,268,29,8/31/2023,Routine Check,General
+630,307,24,11/19/2023,Emergency,General
+631,29,2,12/30/2023,Emergency,General
+632,432,16,3/28/2025,Routine Check,Emergency
+633,320,21,3/7/2025,Routine Check,Emergency
+634,405,16,2/4/2024,Routine Check,Emergency
+635,205,6,5/1/2024,Follow-up,General
+636,394,16,6/30/2024,Follow-up,Diabetes Clinic
+637,439,4,12/7/2023,Follow-up,Emergency
+638,224,14,9/6/2024,Follow-up,Emergency
+639,319,10,2/22/2025,Follow-up,Emergency
+640,67,26,8/20/2024,Emergency,Emergency
+641,187,16,3/21/2025,Emergency,Emergency
+642,485,4,11/3/2023,Routine Check,Emergency
+643,263,23,4/15/2024,Emergency,General
+644,92,16,2/28/2024,Emergency,Emergency
+645,410,4,11/10/2023,Emergency,Diabetes Clinic
+646,379,29,12/13/2023,Emergency,Emergency
+647,274,28,12/4/2024,Emergency,General
+648,59,15,2/1/2025,Routine Check,Diabetes Clinic
+649,352,12,5/1/2025,Follow-up,Diabetes Clinic
+650,318,2,7/10/2024,Routine Check,Emergency
+651,64,17,11/12/2023,Follow-up,Diabetes Clinic
+652,214,18,10/4/2023,Follow-up,Emergency
+653,71,6,10/31/2023,Follow-up,Diabetes Clinic
+654,336,13,1/6/2025,Routine Check,Emergency
+655,178,14,1/1/2025,Routine Check,Emergency
+656,142,13,10/30/2024,Follow-up,General
+657,468,7,4/16/2024,Routine Check,Emergency
+658,360,9,5/21/2024,Follow-up,General
+659,301,19,5/25/2025,Routine Check,Emergency
+660,409,2,8/11/2024,Emergency,General
+661,4,15,6/18/2024,Routine Check,Diabetes Clinic
+662,343,14,6/24/2025,Routine Check,Diabetes Clinic
+663,143,6,1/16/2024,Follow-up,General
+664,271,4,7/17/2025,Follow-up,General
+665,407,29,9/6/2023,Follow-up,General
+666,332,23,1/1/2025,Follow-up,General
+667,70,10,1/12/2024,Follow-up,General
+668,96,25,7/7/2024,Routine Check,Emergency
+669,229,29,7/14/2025,Follow-up,General
+670,396,5,2/1/2024,Emergency,Diabetes Clinic
+671,140,4,8/1/2024,Emergency,Diabetes Clinic
+672,265,8,8/15/2023,Routine Check,General
+673,118,11,6/26/2024,Emergency,Emergency
+674,212,13,2/4/2025,Follow-up,Diabetes Clinic
+675,234,9,4/25/2025,Follow-up,General
+676,195,18,2/4/2024,Follow-up,Diabetes Clinic
+677,196,14,5/5/2025,Routine Check,Emergency
+678,339,9,7/11/2025,Follow-up,Diabetes Clinic
+679,482,29,6/22/2025,Follow-up,Emergency
+680,101,16,3/4/2025,Emergency,General
+681,79,28,3/17/2025,Follow-up,Diabetes Clinic
+682,340,1,2/29/2024,Routine Check,Emergency
+683,293,21,5/31/2024,Routine Check,Diabetes Clinic
+684,498,21,8/18/2024,Routine Check,General
+685,305,29,3/25/2025,Emergency,Diabetes Clinic
+686,70,27,11/21/2023,Routine Check,Diabetes Clinic
+687,187,12,3/24/2024,Emergency,General
+688,237,22,2/22/2024,Routine Check,General
+689,490,15,10/28/2023,Follow-up,General
+690,474,28,7/15/2024,Follow-up,Emergency
+691,355,2,7/20/2025,Emergency,Emergency
+692,106,1,6/24/2025,Follow-up,General
+693,329,5,3/26/2024,Follow-up,Emergency
+694,1,1,8/19/2024,Emergency,Emergency
+695,28,14,5/16/2025,Routine Check,Emergency
+696,210,2,6/5/2024,Follow-up,Diabetes Clinic
+697,3,23,9/23/2024,Follow-up,Diabetes Clinic
+698,443,23,10/14/2024,Routine Check,Emergency
+699,453,16,7/11/2025,Emergency,Diabetes Clinic
+700,478,30,6/5/2024,Routine Check,General
+701,189,22,2/18/2024,Routine Check,Emergency
+702,94,7,7/16/2024,Emergency,Diabetes Clinic
+703,15,14,5/23/2024,Routine Check,Diabetes Clinic
+704,100,23,11/10/2024,Routine Check,Diabetes Clinic
+705,387,15,1/13/2025,Routine Check,General
+706,355,21,2/4/2025,Follow-up,Emergency
+707,94,1,5/29/2024,Emergency,General
+708,295,12,6/26/2025,Follow-up,Diabetes Clinic
+709,179,13,6/11/2025,Routine Check,Emergency
+710,127,1,5/11/2024,Follow-up,General
+711,354,30,3/16/2024,Follow-up,General
+712,78,20,11/3/2024,Emergency,Diabetes Clinic
+713,138,14,10/24/2023,Emergency,General
+714,480,5,6/12/2024,Emergency,Emergency
+715,417,21,2/9/2024,Routine Check,Diabetes Clinic
+716,111,30,2/3/2024,Follow-up,Emergency
+717,58,23,12/18/2023,Routine Check,Diabetes Clinic
+718,192,23,3/8/2025,Routine Check,General
+719,71,30,1/2/2025,Follow-up,General
+720,45,26,9/12/2023,Follow-up,Emergency
+721,330,10,11/6/2024,Routine Check,Diabetes Clinic
+722,35,8,10/17/2023,Emergency,General
+723,336,5,2/26/2025,Routine Check,Diabetes Clinic
+724,145,6,6/19/2025,Emergency,Diabetes Clinic
+725,408,14,2/15/2025,Emergency,General
+726,487,18,10/31/2023,Follow-up,General
+727,73,21,3/29/2024,Routine Check,Emergency
+728,35,25,7/8/2025,Routine Check,Emergency
+729,250,27,2/21/2024,Emergency,Diabetes Clinic
+730,48,18,4/28/2024,Emergency,Diabetes Clinic
+731,261,2,10/12/2024,Follow-up,Emergency
+732,291,10,12/14/2023,Emergency,Diabetes Clinic
+733,144,10,5/16/2024,Emergency,General
+734,250,19,12/28/2024,Routine Check,Emergency
+735,328,17,11/17/2024,Emergency,Diabetes Clinic
+736,169,5,11/12/2024,Follow-up,Emergency
+737,193,7,4/7/2025,Routine Check,General
+738,254,18,9/1/2023,Follow-up,Emergency
+739,51,3,7/16/2025,Follow-up,Emergency
+740,304,8,9/8/2023,Emergency,Emergency
+741,431,4,9/24/2023,Follow-up,Diabetes Clinic
+742,168,17,6/9/2024,Follow-up,General
+743,110,2,6/9/2025,Follow-up,General
+744,125,7,6/24/2025,Follow-up,Diabetes Clinic
+745,458,26,9/24/2024,Emergency,Emergency
+746,271,10,4/24/2025,Emergency,Diabetes Clinic
+747,292,27,1/8/2024,Routine Check,Diabetes Clinic
+748,2,5,10/9/2023,Routine Check,Diabetes Clinic
+749,193,4,5/6/2024,Follow-up,Diabetes Clinic
+750,268,14,9/16/2024,Follow-up,Emergency
+751,70,17,12/6/2024,Follow-up,Emergency
+752,5,18,9/22/2024,Follow-up,Emergency
+753,152,13,12/12/2024,Routine Check,Emergency
+754,419,23,11/4/2023,Follow-up,Emergency
+755,54,16,4/16/2025,Follow-up,General
+756,470,12,12/27/2023,Routine Check,Emergency
+757,51,15,4/19/2025,Follow-up,Emergency
+758,235,4,8/3/2024,Routine Check,Diabetes Clinic
+759,47,1,12/21/2024,Routine Check,General
+760,173,16,3/15/2024,Follow-up,General
+761,436,15,12/1/2023,Follow-up,Diabetes Clinic
+762,370,30,7/30/2024,Routine Check,Emergency
+763,373,23,4/2/2025,Routine Check,Emergency
+764,201,30,2/29/2024,Emergency,General
+765,105,11,11/5/2024,Emergency,Diabetes Clinic
+766,112,9,2/15/2025,Follow-up,Diabetes Clinic
+767,422,13,9/30/2023,Follow-up,General
+768,420,4,1/1/2024,Emergency,Diabetes Clinic
+769,184,1,10/19/2024,Follow-up,Diabetes Clinic
+770,382,18,2/17/2025,Emergency,Diabetes Clinic
+771,162,22,9/2/2024,Follow-up,Diabetes Clinic
+772,311,25,8/9/2023,Routine Check,Diabetes Clinic
+773,16,1,12/18/2024,Follow-up,General
+774,374,15,4/27/2024,Routine Check,General
+775,467,10,10/18/2023,Emergency,General
+776,462,1,8/30/2024,Emergency,General
+777,386,28,3/6/2024,Follow-up,General
+778,264,17,2/17/2024,Follow-up,General
+779,425,20,7/13/2025,Emergency,General
+780,323,28,5/23/2024,Routine Check,Emergency
+781,34,6,5/30/2024,Emergency,Emergency
+782,486,21,11/12/2024,Emergency,General
+783,301,8,7/25/2025,Emergency,General
+784,276,17,3/12/2024,Routine Check,General
+785,119,15,6/22/2025,Emergency,Emergency
+786,76,7,3/10/2024,Emergency,General
+787,81,5,11/28/2024,Follow-up,General
+788,308,25,3/30/2024,Emergency,Diabetes Clinic
+789,248,27,11/22/2024,Emergency,Emergency
+790,336,2,7/2/2025,Follow-up,Emergency
+791,246,10,11/19/2023,Follow-up,General
+792,73,9,5/26/2025,Follow-up,General
+793,427,7,8/15/2024,Follow-up,General
+794,150,18,4/2/2025,Follow-up,General
+795,320,13,9/19/2023,Emergency,Emergency
+796,50,2,11/24/2024,Routine Check,Diabetes Clinic
+797,133,9,8/23/2024,Routine Check,Emergency
+798,261,23,3/13/2025,Follow-up,General
+799,47,12,11/11/2023,Routine Check,General
+800,239,3,7/9/2025,Routine Check,General
+801,339,14,8/3/2025,Routine Check,Emergency
+802,419,11,11/6/2024,Routine Check,Diabetes Clinic
+803,210,25,2/3/2025,Routine Check,General
+804,309,16,7/8/2024,Emergency,Diabetes Clinic
+805,466,18,9/24/2023,Emergency,Diabetes Clinic
+806,157,22,7/25/2025,Routine Check,Emergency
+807,243,17,11/11/2023,Emergency,Emergency
+808,355,28,2/2/2025,Routine Check,Diabetes Clinic
+809,167,10,4/21/2024,Follow-up,Emergency
+810,84,29,4/15/2024,Emergency,Emergency
+811,49,7,6/20/2024,Follow-up,Diabetes Clinic
+812,90,17,7/21/2024,Follow-up,Diabetes Clinic
+813,70,18,12/4/2024,Follow-up,Diabetes Clinic
+814,225,14,5/23/2025,Follow-up,Diabetes Clinic
+815,388,3,6/11/2024,Follow-up,General
+816,336,20,11/19/2023,Emergency,Emergency
+817,219,12,7/6/2025,Follow-up,Diabetes Clinic
+818,235,4,1/11/2025,Follow-up,Emergency
+819,126,10,9/9/2024,Emergency,Diabetes Clinic
+820,277,23,8/26/2024,Routine Check,Emergency
+821,5,3,3/13/2024,Emergency,General
+822,308,24,9/19/2024,Routine Check,General
+823,348,11,1/15/2025,Routine Check,Emergency
+824,396,21,3/24/2025,Follow-up,General
+825,245,25,8/4/2025,Routine Check,General
+826,23,14,4/12/2025,Emergency,Emergency
+827,150,26,6/30/2024,Emergency,Emergency
+828,216,11,9/19/2023,Routine Check,Diabetes Clinic
+829,90,12,4/11/2024,Follow-up,General
+830,191,27,2/9/2025,Follow-up,Diabetes Clinic
+831,247,29,5/7/2024,Emergency,General
+832,383,2,7/28/2025,Routine Check,Emergency
+833,287,3,12/29/2024,Routine Check,General
+834,386,6,11/23/2024,Routine Check,Diabetes Clinic
+835,2,28,11/1/2023,Follow-up,Emergency
+836,332,18,12/29/2023,Emergency,General
+837,220,14,7/26/2024,Emergency,Diabetes Clinic
+838,489,15,11/3/2024,Routine Check,Diabetes Clinic
+839,257,19,12/14/2023,Follow-up,Emergency
+840,479,11,3/28/2024,Follow-up,Diabetes Clinic
+841,222,6,10/2/2023,Follow-up,Emergency
+842,5,5,4/26/2025,Routine Check,General
+843,78,2,11/26/2023,Follow-up,Diabetes Clinic
+844,35,15,8/14/2023,Follow-up,Emergency
+845,131,28,3/2/2024,Follow-up,Diabetes Clinic
+846,323,7,8/17/2023,Routine Check,General
+847,388,22,8/3/2025,Follow-up,General
+848,475,15,6/22/2025,Follow-up,Emergency
+849,246,27,1/16/2024,Emergency,General
+850,197,28,4/18/2025,Emergency,Diabetes Clinic
+851,224,20,9/28/2023,Emergency,General
+852,371,17,10/15/2024,Follow-up,Emergency
+853,374,25,1/6/2025,Emergency,Emergency
+854,236,23,3/6/2024,Routine Check,General
+855,392,15,3/13/2025,Emergency,Emergency
+856,454,8,3/30/2024,Emergency,Diabetes Clinic
+857,27,19,8/22/2023,Routine Check,General
+858,476,14,3/6/2024,Follow-up,General
+859,155,14,6/22/2025,Emergency,Diabetes Clinic
+860,116,13,5/13/2025,Follow-up,Emergency
+861,363,4,1/16/2025,Emergency,Emergency
+862,163,9,7/12/2025,Emergency,General
+863,33,28,2/16/2024,Follow-up,General
+864,61,2,12/16/2024,Emergency,Emergency
+865,375,2,8/7/2023,Emergency,Diabetes Clinic
+866,308,1,9/27/2024,Routine Check,Emergency
+867,213,22,10/16/2024,Follow-up,Emergency
+868,369,13,11/10/2024,Emergency,Diabetes Clinic
+869,207,1,1/2/2025,Follow-up,Diabetes Clinic
+870,226,25,4/20/2025,Routine Check,Emergency
+871,148,7,10/15/2024,Emergency,Emergency
+872,293,21,3/18/2025,Follow-up,General
+873,327,19,1/15/2024,Follow-up,Emergency
+874,132,6,6/21/2025,Emergency,General
+875,299,20,7/12/2025,Emergency,Emergency
+876,246,2,4/19/2024,Follow-up,Emergency
+877,222,13,6/4/2025,Routine Check,General
+878,321,11,12/3/2024,Emergency,General
+879,342,7,5/5/2025,Emergency,Emergency
+880,120,10,2/12/2024,Follow-up,Emergency
+881,414,3,1/10/2024,Routine Check,Diabetes Clinic
+882,303,16,4/15/2025,Emergency,Emergency
+883,221,3,9/28/2024,Emergency,General
+884,387,16,1/24/2024,Emergency,Diabetes Clinic
+885,174,24,11/18/2023,Follow-up,Emergency
+886,494,3,11/3/2024,Emergency,Emergency
+887,18,27,3/6/2025,Follow-up,General
+888,76,3,10/31/2024,Emergency,General
+889,468,4,7/5/2024,Emergency,General
+890,360,27,10/23/2023,Follow-up,General
+891,314,7,4/2/2025,Emergency,Emergency
+892,441,25,6/18/2024,Follow-up,General
+893,268,18,8/8/2023,Emergency,Emergency
+894,405,24,9/14/2023,Routine Check,Emergency
+895,381,19,11/3/2024,Routine Check,General
+896,142,27,4/28/2024,Follow-up,General
+897,462,25,1/9/2024,Emergency,General
+898,362,15,12/21/2023,Follow-up,General
+899,144,28,10/28/2023,Routine Check,General
+900,296,6,3/10/2024,Routine Check,Diabetes Clinic
+901,246,11,4/23/2024,Follow-up,Emergency
+902,151,4,3/12/2025,Routine Check,Diabetes Clinic
+903,406,4,7/9/2024,Follow-up,Diabetes Clinic
+904,44,16,11/22/2023,Routine Check,Diabetes Clinic
+905,239,17,6/30/2024,Follow-up,General
+906,266,16,11/4/2023,Emergency,Diabetes Clinic
+907,210,8,11/24/2023,Routine Check,General
+908,470,16,1/6/2024,Routine Check,General
+909,409,14,1/24/2025,Routine Check,Emergency
+910,312,27,1/13/2024,Routine Check,General
+911,235,6,9/30/2024,Follow-up,Diabetes Clinic
+912,44,22,12/30/2024,Follow-up,General
+913,411,5,10/21/2023,Routine Check,Emergency
+914,397,18,4/8/2024,Emergency,Emergency
+915,433,1,4/19/2024,Routine Check,Diabetes Clinic
+916,376,28,11/8/2024,Routine Check,Emergency
+917,477,7,4/5/2024,Routine Check,Emergency
+918,384,24,11/26/2023,Routine Check,General
+919,495,9,11/18/2023,Routine Check,General
+920,440,29,8/12/2023,Emergency,Emergency
+921,417,5,8/19/2023,Routine Check,Emergency
+922,319,13,12/10/2024,Follow-up,General
+923,391,21,1/6/2024,Routine Check,Emergency
+924,367,8,2/15/2024,Routine Check,Emergency
+925,394,3,3/24/2025,Routine Check,Diabetes Clinic
+926,178,12,6/1/2025,Routine Check,General
+927,102,30,10/21/2024,Routine Check,Emergency
+928,59,24,5/9/2024,Emergency,General
+929,67,14,1/30/2024,Follow-up,Emergency
+930,359,21,10/25/2024,Emergency,General
+931,93,18,9/14/2023,Emergency,General
+932,332,19,10/12/2023,Emergency,Diabetes Clinic
+933,80,29,3/7/2025,Routine Check,General
+934,436,17,12/17/2024,Follow-up,Emergency
+935,443,7,1/15/2024,Follow-up,Diabetes Clinic
+936,1,13,4/29/2025,Routine Check,Emergency
+937,204,14,2/18/2024,Follow-up,Diabetes Clinic
+938,263,7,6/19/2025,Follow-up,Diabetes Clinic
+939,13,5,5/22/2024,Emergency,Diabetes Clinic
+940,84,25,12/7/2024,Routine Check,Diabetes Clinic
+941,171,26,6/24/2025,Follow-up,Emergency
+942,255,11,3/11/2025,Emergency,Emergency
+943,56,17,2/25/2024,Emergency,General
+944,388,2,10/3/2024,Emergency,Emergency
+945,25,8,3/26/2024,Follow-up,Diabetes Clinic
+946,135,8,5/30/2024,Routine Check,General
+947,130,30,3/12/2025,Emergency,Diabetes Clinic
+948,206,26,12/15/2023,Emergency,Emergency
+949,232,3,2/21/2025,Emergency,General
+950,79,4,9/5/2023,Routine Check,Emergency
+951,115,12,11/26/2024,Follow-up,General
+952,173,30,9/9/2023,Routine Check,Emergency
+953,55,23,9/16/2024,Emergency,Diabetes Clinic
+954,385,7,7/5/2025,Emergency,General
+955,252,8,2/2/2025,Emergency,Diabetes Clinic
+956,442,4,12/22/2024,Emergency,Emergency
+957,167,8,4/20/2024,Emergency,Emergency
+958,79,3,7/7/2025,Routine Check,Diabetes Clinic
+959,123,19,2/19/2024,Routine Check,General
+960,297,17,2/3/2025,Routine Check,General
+961,408,11,5/1/2024,Follow-up,General
+962,160,4,5/11/2025,Emergency,Diabetes Clinic
+963,353,26,11/7/2023,Routine Check,Emergency
+964,173,11,7/11/2025,Follow-up,Diabetes Clinic
+965,55,30,11/10/2023,Follow-up,General
+966,81,18,8/5/2023,Follow-up,General
+967,153,11,5/19/2025,Follow-up,Diabetes Clinic
+968,173,16,5/14/2025,Routine Check,Emergency
+969,207,29,8/12/2024,Follow-up,Emergency
+970,418,21,10/26/2023,Follow-up,Diabetes Clinic
+971,341,27,7/15/2025,Follow-up,Diabetes Clinic
+972,392,30,5/5/2024,Emergency,General
+973,218,8,3/7/2024,Follow-up,Diabetes Clinic
+974,421,23,12/26/2024,Routine Check,General
+975,80,4,3/29/2025,Routine Check,Emergency
+976,56,3,2/6/2024,Routine Check,Emergency
+977,474,16,6/8/2025,Follow-up,General
+978,60,8,5/5/2024,Routine Check,General
+979,82,14,8/17/2024,Routine Check,Diabetes Clinic
+980,388,12,12/16/2023,Routine Check,Emergency
+981,454,2,6/15/2024,Follow-up,General
+982,377,25,11/10/2024,Follow-up,General
+983,357,1,11/27/2024,Emergency,General
+984,82,9,2/16/2025,Follow-up,Diabetes Clinic
+985,141,22,3/4/2025,Emergency,Emergency
+986,293,23,6/23/2025,Follow-up,Diabetes Clinic
+987,261,5,10/13/2024,Routine Check,Diabetes Clinic
+988,186,22,4/23/2025,Routine Check,Emergency
+989,422,23,7/1/2024,Routine Check,Emergency
+990,79,10,2/15/2024,Routine Check,Diabetes Clinic
+991,364,14,3/14/2025,Follow-up,General
+992,479,21,7/31/2025,Follow-up,General
+993,248,11,2/17/2024,Emergency,Diabetes Clinic
+994,167,19,7/4/2025,Emergency,Diabetes Clinic
+995,7,30,12/12/2024,Follow-up,Emergency
+996,424,24,9/10/2024,Routine Check,General
+997,55,20,12/9/2024,Follow-up,General
+998,349,4,3/31/2024,Routine Check,Emergency
+999,104,5,10/16/2023,Emergency,General
+1000,273,4,6/26/2025,Follow-up,Emergency
+1001,214,29,12/4/2023,Routine Check,General
+1002,425,3,4/5/2025,Follow-up,Emergency
+1003,335,12,10/26/2024,Emergency,General
+1004,206,4,9/9/2024,Follow-up,Emergency
+1005,190,16,8/6/2023,Emergency,Diabetes Clinic
+1006,5,15,12/9/2023,Follow-up,General
+1007,64,1,9/28/2024,Follow-up,General
+1008,117,10,12/8/2023,Routine Check,Emergency
+1009,21,4,5/2/2024,Follow-up,General
+1010,176,17,6/2/2024,Routine Check,Diabetes Clinic
+1011,116,16,7/30/2025,Follow-up,Diabetes Clinic
+1012,119,25,8/9/2023,Emergency,Diabetes Clinic
+1013,409,26,6/11/2024,Emergency,Emergency
+1014,351,7,7/14/2025,Routine Check,Diabetes Clinic
+1015,239,17,6/16/2024,Follow-up,Diabetes Clinic
+1016,208,8,11/11/2023,Follow-up,Emergency
+1017,71,10,3/11/2024,Follow-up,Emergency
+1018,307,16,11/13/2023,Routine Check,General
+1019,403,2,2/23/2025,Routine Check,Emergency
+1020,283,19,6/17/2025,Follow-up,Diabetes Clinic
+1021,93,7,3/26/2025,Follow-up,General
+1022,389,29,6/2/2025,Follow-up,Emergency
+1023,414,11,4/26/2025,Routine Check,General
+1024,389,22,9/4/2024,Emergency,Emergency
+1025,301,19,12/7/2023,Routine Check,General
+1026,434,11,2/23/2024,Emergency,Emergency
+1027,195,1,11/22/2023,Follow-up,Emergency
+1028,337,8,7/9/2025,Follow-up,General
+1029,390,29,8/27/2024,Follow-up,Emergency
+1030,12,14,1/6/2024,Emergency,Emergency
+1031,394,11,7/15/2025,Routine Check,General
+1032,133,9,11/3/2024,Routine Check,General
+1033,26,24,6/6/2025,Routine Check,Diabetes Clinic
+1034,167,24,3/12/2025,Emergency,Diabetes Clinic
+1035,229,18,12/14/2024,Emergency,Diabetes Clinic
+1036,295,7,11/12/2024,Follow-up,General
+1037,339,24,3/24/2025,Follow-up,Emergency
+1038,143,27,3/29/2024,Follow-up,Emergency
+1039,311,20,9/9/2023,Follow-up,Emergency
+1040,279,30,1/8/2024,Follow-up,Emergency
+1041,435,19,1/8/2025,Routine Check,General
+1042,51,5,1/26/2025,Routine Check,General
+1043,397,1,4/7/2024,Routine Check,General
+1044,405,10,9/16/2023,Routine Check,Emergency
+1045,187,6,6/21/2025,Routine Check,General
+1046,234,4,11/15/2024,Routine Check,General
+1047,20,13,1/12/2024,Emergency,Diabetes Clinic
+1048,303,30,10/13/2024,Routine Check,General
+1049,182,9,3/6/2025,Emergency,General
+1050,113,15,8/12/2023,Emergency,Emergency
+1051,87,5,5/10/2024,Routine Check,Emergency
+1052,300,17,12/24/2023,Emergency,General
+1053,109,23,1/4/2024,Routine Check,Diabetes Clinic
+1054,457,10,8/17/2024,Follow-up,General
+1055,403,30,12/10/2023,Routine Check,General
+1056,376,6,8/8/2023,Routine Check,Diabetes Clinic
+1057,27,4,12/31/2024,Follow-up,Emergency
+1058,169,3,5/3/2025,Emergency,Diabetes Clinic
+1059,456,24,6/10/2025,Routine Check,Emergency
+1060,328,3,10/8/2023,Follow-up,Diabetes Clinic
+1061,368,26,3/22/2025,Emergency,Diabetes Clinic
+1062,265,2,4/20/2025,Follow-up,General
+1063,115,26,4/15/2024,Follow-up,Emergency
+1064,312,29,9/10/2024,Routine Check,Emergency
+1065,231,30,10/5/2023,Follow-up,General
+1066,397,15,10/30/2024,Routine Check,Emergency
+1067,76,5,4/19/2025,Follow-up,Diabetes Clinic
+1068,264,8,9/19/2024,Follow-up,Emergency
+1069,61,17,8/22/2023,Follow-up,Diabetes Clinic
+1070,96,15,8/21/2023,Emergency,General
+1071,315,17,12/27/2023,Routine Check,General
+1072,9,10,12/30/2023,Routine Check,General
+1073,46,17,10/30/2023,Routine Check,Emergency
+1074,168,11,11/30/2024,Follow-up,Diabetes Clinic
+1075,74,13,11/26/2023,Emergency,General
+1076,167,24,4/14/2024,Routine Check,Emergency
+1077,297,14,11/21/2023,Routine Check,General
+1078,469,26,1/3/2025,Emergency,Diabetes Clinic
+1079,28,7,3/5/2024,Follow-up,General
+1080,3,11,4/10/2024,Routine Check,General
+1081,258,14,9/5/2023,Routine Check,Emergency
+1082,54,20,9/16/2023,Emergency,Diabetes Clinic
+1083,115,27,8/11/2024,Routine Check,Diabetes Clinic
+1084,215,9,5/6/2025,Follow-up,Emergency
+1085,45,19,7/7/2025,Emergency,Diabetes Clinic
+1086,116,27,9/30/2023,Follow-up,General
+1087,480,27,3/24/2024,Routine Check,General
+1088,411,9,3/7/2025,Follow-up,Diabetes Clinic
+1089,134,5,11/20/2023,Follow-up,Diabetes Clinic
+1090,276,5,8/16/2024,Follow-up,Emergency
+1091,474,17,5/12/2024,Follow-up,General
+1092,148,10,8/24/2023,Follow-up,Diabetes Clinic
+1093,116,29,6/23/2024,Routine Check,General
+1094,495,3,8/15/2023,Emergency,General
+1095,494,6,12/18/2023,Emergency,Diabetes Clinic
+1096,129,21,2/17/2025,Emergency,Emergency
+1097,27,22,7/7/2024,Emergency,Diabetes Clinic
+1098,136,21,9/23/2024,Emergency,Diabetes Clinic
+1099,69,24,8/10/2023,Routine Check,Diabetes Clinic
+1100,88,5,2/6/2024,Routine Check,Emergency
+1101,101,11,12/4/2024,Emergency,General
+1102,287,17,1/7/2024,Emergency,General
+1103,175,22,8/29/2024,Follow-up,Diabetes Clinic
+1104,48,11,3/5/2025,Routine Check,Emergency
+1105,359,15,12/15/2024,Emergency,General
+1106,199,17,9/11/2023,Routine Check,Diabetes Clinic
+1107,225,20,6/11/2024,Emergency,Diabetes Clinic
+1108,221,19,12/6/2024,Follow-up,General
+1109,27,6,3/10/2024,Follow-up,Emergency
+1110,356,21,8/29/2023,Routine Check,Emergency
+1111,344,8,1/20/2025,Routine Check,Diabetes Clinic
+1112,339,24,1/28/2024,Follow-up,Emergency
+1113,364,23,3/26/2025,Follow-up,Emergency
+1114,273,22,12/15/2023,Emergency,General
+1115,223,6,8/21/2023,Routine Check,General
+1116,357,17,1/5/2024,Routine Check,Diabetes Clinic
+1117,488,16,6/2/2025,Emergency,Emergency
+1118,450,25,4/8/2025,Emergency,General
+1119,6,11,10/12/2024,Emergency,Emergency
+1120,427,21,1/31/2025,Emergency,General
+1121,413,7,4/11/2025,Emergency,Diabetes Clinic
+1122,402,17,7/23/2025,Routine Check,General
+1123,407,20,4/4/2025,Follow-up,Emergency
+1124,350,29,3/4/2025,Follow-up,General
+1125,336,1,3/11/2024,Follow-up,Emergency
+1126,356,27,11/9/2024,Follow-up,Emergency
+1127,451,10,3/25/2024,Follow-up,Diabetes Clinic
+1128,472,16,6/26/2024,Follow-up,General
+1129,446,25,1/24/2024,Emergency,Diabetes Clinic
+1130,66,16,6/28/2024,Emergency,Diabetes Clinic
+1131,411,21,6/15/2025,Follow-up,Emergency
+1132,440,29,9/24/2023,Emergency,Diabetes Clinic
+1133,64,14,11/22/2023,Follow-up,Diabetes Clinic
+1134,18,30,3/10/2024,Emergency,Diabetes Clinic
+1135,385,28,5/11/2025,Follow-up,General
+1136,75,4,11/6/2024,Follow-up,General
+1137,29,22,1/8/2024,Follow-up,General
+1138,459,1,1/31/2024,Follow-up,Emergency
+1139,288,15,7/26/2025,Follow-up,General
+1140,245,17,5/28/2025,Emergency,Diabetes Clinic
+1141,199,4,5/5/2025,Follow-up,Emergency
+1142,122,28,4/3/2024,Follow-up,General
+1143,115,30,10/25/2023,Routine Check,General
+1144,380,29,12/13/2023,Follow-up,Emergency
+1145,317,19,8/9/2024,Follow-up,Emergency
+1146,296,27,2/16/2024,Routine Check,General
+1147,37,25,2/24/2025,Routine Check,Diabetes Clinic
+1148,383,30,2/2/2025,Routine Check,General
+1149,183,29,8/17/2023,Emergency,Emergency
+1150,386,4,6/16/2024,Follow-up,Diabetes Clinic
+1151,286,3,6/26/2025,Routine Check,Emergency
+1152,106,18,7/28/2025,Emergency,Emergency
+1153,308,24,1/28/2025,Emergency,Diabetes Clinic
+1154,333,19,7/12/2024,Emergency,General
+1155,443,23,5/13/2024,Follow-up,Diabetes Clinic
+1156,356,15,12/17/2024,Emergency,General
+1157,30,22,9/27/2024,Follow-up,Emergency
+1158,489,2,6/3/2024,Routine Check,Diabetes Clinic
+1159,251,5,8/14/2024,Routine Check,General
+1160,199,24,5/31/2025,Emergency,General
+1161,200,9,10/31/2024,Emergency,Diabetes Clinic
+1162,427,8,6/24/2025,Routine Check,General
+1163,241,14,12/1/2024,Emergency,Emergency
+1164,427,17,8/30/2023,Follow-up,Emergency
+1165,314,19,11/14/2024,Follow-up,Diabetes Clinic
+1166,329,17,12/9/2023,Follow-up,Diabetes Clinic
+1167,259,20,6/17/2025,Routine Check,General
+1168,490,24,5/28/2024,Follow-up,Diabetes Clinic
+1169,56,22,11/17/2024,Follow-up,Emergency
+1170,380,19,5/29/2024,Follow-up,Emergency
+1171,363,19,2/14/2025,Follow-up,Emergency
+1172,265,9,2/21/2025,Emergency,Diabetes Clinic
+1173,362,18,5/9/2025,Emergency,General
+1174,84,14,11/24/2023,Emergency,Diabetes Clinic
+1175,458,18,2/18/2025,Follow-up,Emergency
+1176,389,21,12/21/2024,Follow-up,Emergency
+1177,163,10,2/22/2025,Routine Check,Emergency
+1178,366,26,9/12/2024,Follow-up,General
+1179,104,19,12/17/2024,Follow-up,Emergency
+1180,472,8,8/25/2023,Follow-up,Diabetes Clinic
+1181,121,22,10/17/2023,Follow-up,General
+1182,21,21,10/30/2023,Emergency,Emergency
+1183,483,24,3/7/2024,Follow-up,General
+1184,270,2,11/7/2023,Emergency,Diabetes Clinic
+1185,361,19,8/22/2023,Follow-up,Diabetes Clinic
+1186,280,1,7/2/2024,Follow-up,General
+1187,380,15,5/22/2025,Emergency,Emergency
+1188,400,6,7/7/2024,Follow-up,Diabetes Clinic
+1189,319,6,9/11/2024,Emergency,Diabetes Clinic
+1190,74,30,2/1/2025,Follow-up,General
+1191,356,28,12/1/2024,Emergency,Diabetes Clinic
+1192,243,25,12/31/2023,Routine Check,General
+1193,32,15,8/31/2024,Emergency,Emergency
+1194,295,14,7/15/2024,Emergency,Diabetes Clinic
+1195,111,9,11/24/2024,Routine Check,General
+1196,313,19,4/23/2025,Follow-up,Diabetes Clinic
+1197,495,17,11/7/2024,Follow-up,Diabetes Clinic
+1198,116,19,8/15/2023,Emergency,Diabetes Clinic
+1199,387,8,3/2/2024,Emergency,Diabetes Clinic
+1200,103,1,7/29/2025,Emergency,General
+1201,356,28,9/25/2023,Emergency,General
+1202,32,30,4/3/2024,Emergency,Emergency
+1203,14,17,1/12/2025,Routine Check,Diabetes Clinic
+1204,42,21,1/10/2024,Emergency,Emergency
+1205,313,8,10/14/2023,Follow-up,Emergency
+1206,341,9,10/17/2024,Emergency,General
+1207,389,28,12/31/2024,Emergency,General
+1208,11,5,3/13/2024,Routine Check,Emergency
+1209,174,21,8/24/2023,Follow-up,Diabetes Clinic
+1210,248,24,11/10/2024,Follow-up,Diabetes Clinic
+1211,185,24,1/24/2025,Follow-up,Diabetes Clinic
+1212,483,7,12/17/2024,Routine Check,Diabetes Clinic
+1213,436,8,8/30/2023,Emergency,Emergency
+1214,171,24,10/31/2023,Routine Check,Emergency
+1215,198,25,6/1/2024,Emergency,Diabetes Clinic
+1216,285,18,2/24/2024,Routine Check,General
+1217,394,24,9/12/2024,Follow-up,General
+1218,382,3,8/17/2024,Emergency,Emergency
+1219,434,24,9/11/2024,Routine Check,Diabetes Clinic
+1220,140,22,1/8/2024,Follow-up,Emergency
+1221,234,29,7/29/2025,Routine Check,Diabetes Clinic
+1222,167,13,4/21/2025,Emergency,Emergency
+1223,229,1,9/15/2023,Follow-up,General
+1224,246,24,8/20/2023,Emergency,Emergency
+1225,249,14,8/16/2023,Follow-up,General
+1226,116,4,4/14/2024,Emergency,General
+1227,447,24,10/14/2023,Follow-up,Emergency
+1228,336,18,6/7/2024,Routine Check,Emergency
+1229,453,28,12/19/2023,Routine Check,General
+1230,204,2,12/13/2023,Routine Check,General
+1231,57,9,2/22/2024,Emergency,Diabetes Clinic
+1232,14,21,3/22/2024,Emergency,General
+1233,348,18,9/24/2023,Emergency,General
+1234,470,24,3/30/2024,Routine Check,Diabetes Clinic
+1235,457,7,6/1/2024,Routine Check,General
+1236,405,29,1/22/2025,Emergency,General
+1237,217,1,9/22/2023,Emergency,Diabetes Clinic
+1238,437,11,2/27/2025,Emergency,Diabetes Clinic
+1239,4,4,2/7/2024,Follow-up,General
+1240,167,29,7/24/2024,Emergency,Emergency
+1241,226,15,4/2/2025,Routine Check,Diabetes Clinic
+1242,246,3,5/12/2024,Routine Check,Emergency
+1243,73,3,3/20/2024,Emergency,Diabetes Clinic
+1244,195,4,10/31/2023,Follow-up,General
+1245,261,6,2/9/2025,Emergency,General
+1246,421,22,6/5/2024,Routine Check,Emergency
+1247,41,2,12/24/2024,Routine Check,Diabetes Clinic
+1248,128,22,7/1/2025,Follow-up,General
+1249,316,14,11/11/2023,Emergency,General
+1250,135,16,12/1/2024,Follow-up,Diabetes Clinic
+1251,121,13,7/4/2025,Routine Check,Emergency
+1252,407,23,2/15/2025,Follow-up,General
+1253,143,11,12/29/2024,Routine Check,General
+1254,93,16,11/4/2023,Emergency,Diabetes Clinic
+1255,481,17,7/17/2025,Follow-up,Emergency
+1256,203,6,6/17/2024,Routine Check,General
+1257,379,25,8/2/2024,Follow-up,General
+1258,62,11,5/27/2025,Emergency,Emergency
+1259,266,4,12/24/2023,Follow-up,General
+1260,217,10,4/15/2025,Emergency,General
+1261,314,22,7/30/2024,Emergency,General
+1262,102,2,6/21/2025,Follow-up,Emergency
+1263,375,21,8/31/2024,Routine Check,Emergency
+1264,254,17,8/11/2024,Emergency,Emergency
+1265,426,21,3/20/2025,Follow-up,Diabetes Clinic
+1266,204,26,10/14/2023,Emergency,Emergency
+1267,246,2,5/21/2025,Emergency,Diabetes Clinic
+1268,223,1,7/7/2024,Emergency,General
+1269,429,10,5/6/2025,Follow-up,Diabetes Clinic
+1270,402,6,8/5/2024,Routine Check,Emergency
+1271,253,2,5/30/2024,Follow-up,Diabetes Clinic
+1272,220,23,10/4/2023,Routine Check,Emergency
+1273,235,23,10/5/2023,Routine Check,Diabetes Clinic
+1274,215,23,8/25/2023,Follow-up,Emergency
+1275,250,16,3/8/2024,Emergency,Emergency
+1276,360,9,4/1/2024,Routine Check,General
+1277,335,10,9/17/2024,Routine Check,Diabetes Clinic
+1278,307,24,1/25/2025,Emergency,Emergency
+1279,103,11,10/26/2024,Follow-up,Diabetes Clinic
+1280,147,7,5/25/2024,Emergency,General
+1281,288,12,11/26/2024,Routine Check,General
+1282,226,9,1/8/2024,Emergency,General
+1283,216,21,11/13/2023,Routine Check,General
+1284,301,15,10/28/2023,Emergency,General
+1285,227,10,9/25/2024,Emergency,Diabetes Clinic
+1286,454,10,7/30/2025,Emergency,Diabetes Clinic
+1287,184,3,9/22/2024,Routine Check,Emergency
+1288,79,15,10/12/2024,Routine Check,Diabetes Clinic
+1289,179,15,11/14/2023,Emergency,Diabetes Clinic
+1290,255,6,3/12/2025,Emergency,Emergency
+1291,162,28,12/4/2024,Routine Check,General
+1292,179,22,5/23/2025,Emergency,Emergency
+1293,267,6,12/2/2023,Follow-up,Emergency
+1294,332,10,2/11/2024,Routine Check,General
+1295,145,22,12/13/2024,Routine Check,Diabetes Clinic
+1296,143,9,4/30/2025,Follow-up,General
+1297,431,26,10/2/2024,Routine Check,General
+1298,200,26,3/21/2024,Follow-up,General
+1299,152,22,2/1/2025,Follow-up,General
+1300,277,7,7/15/2024,Emergency,General
+1301,496,1,3/12/2024,Follow-up,General
+1302,5,8,12/13/2023,Routine Check,Diabetes Clinic
+1303,73,6,2/9/2024,Follow-up,General
+1304,214,5,4/14/2025,Follow-up,Emergency
+1305,109,28,2/1/2024,Follow-up,General
+1306,169,23,2/8/2024,Emergency,General
+1307,312,11,10/23/2024,Routine Check,Diabetes Clinic
+1308,498,21,3/26/2024,Follow-up,General
+1309,278,13,2/25/2024,Emergency,General
+1310,267,7,9/8/2024,Routine Check,Emergency
+1311,253,29,5/14/2024,Routine Check,Emergency
+1312,389,16,4/16/2024,Follow-up,General
+1313,268,26,8/27/2024,Follow-up,General
+1314,246,20,2/26/2024,Follow-up,General
+1315,144,6,4/24/2025,Routine Check,General
+1316,473,20,8/3/2025,Emergency,Diabetes Clinic
+1317,418,29,12/29/2023,Emergency,Emergency
+1318,497,27,4/29/2024,Emergency,Emergency
+1319,49,8,12/30/2023,Follow-up,General
+1320,70,28,8/31/2024,Follow-up,Emergency
+1321,318,22,4/13/2025,Routine Check,Emergency
+1322,143,12,8/24/2023,Routine Check,Diabetes Clinic
+1323,245,14,1/30/2025,Emergency,Emergency
+1324,183,5,7/28/2025,Follow-up,Diabetes Clinic
+1325,399,23,9/8/2024,Emergency,General
+1326,116,25,7/13/2025,Emergency,General
+1327,395,15,12/3/2024,Routine Check,General
+1328,144,21,4/23/2024,Follow-up,Diabetes Clinic
+1329,429,9,8/29/2023,Routine Check,General
+1330,181,10,4/19/2024,Routine Check,General
+1331,123,25,2/26/2024,Follow-up,Emergency
+1332,261,22,7/14/2024,Emergency,General
+1333,324,27,1/15/2025,Routine Check,Diabetes Clinic
+1334,23,3,8/7/2023,Routine Check,Emergency
+1335,266,16,8/29/2023,Follow-up,General
+1336,185,2,12/24/2023,Follow-up,Diabetes Clinic
+1337,163,25,6/25/2025,Follow-up,Diabetes Clinic
+1338,20,27,9/2/2024,Emergency,Diabetes Clinic
+1339,54,21,4/16/2024,Follow-up,General
+1340,259,9,2/10/2025,Emergency,Emergency
+1341,258,2,8/21/2023,Emergency,Diabetes Clinic
+1342,63,2,1/13/2024,Routine Check,Diabetes Clinic
+1343,154,19,1/17/2025,Routine Check,General
+1344,327,30,11/22/2023,Follow-up,Emergency
+1345,250,5,7/14/2025,Follow-up,General
+1346,3,27,11/7/2023,Emergency,Diabetes Clinic
+1347,332,25,8/26/2024,Routine Check,General
+1348,2,28,3/30/2024,Follow-up,Diabetes Clinic
+1349,17,6,6/12/2025,Emergency,General
+1350,94,7,5/21/2025,Follow-up,General
+1351,229,21,11/27/2023,Routine Check,Diabetes Clinic
+1352,124,17,7/8/2024,Follow-up,Emergency
+1353,215,21,8/7/2024,Emergency,General
+1354,177,13,2/14/2025,Emergency,Diabetes Clinic
+1355,293,11,10/23/2024,Routine Check,General
+1356,489,2,11/28/2024,Emergency,Emergency
+1357,68,12,12/2/2024,Routine Check,Emergency
+1358,363,9,2/15/2025,Emergency,General
+1359,308,25,8/26/2024,Routine Check,Diabetes Clinic
+1360,401,28,5/26/2024,Follow-up,Diabetes Clinic
+1361,342,14,3/24/2024,Emergency,Emergency
+1362,138,17,9/25/2023,Follow-up,General
+1363,410,27,4/13/2024,Emergency,Emergency
+1364,373,24,4/15/2024,Emergency,General
+1365,298,24,8/12/2024,Follow-up,Emergency
+1366,46,7,8/25/2023,Emergency,Emergency
+1367,292,8,4/13/2025,Follow-up,Emergency
+1368,146,3,7/11/2025,Emergency,Emergency
+1369,381,9,1/25/2025,Routine Check,General
+1370,299,18,3/1/2024,Follow-up,Diabetes Clinic
+1371,300,19,6/5/2025,Emergency,Diabetes Clinic
+1372,63,25,7/6/2024,Emergency,Diabetes Clinic
+1373,499,2,8/23/2024,Follow-up,Emergency
+1374,449,11,10/20/2024,Follow-up,General
+1375,52,10,7/22/2025,Routine Check,Diabetes Clinic
+1376,194,13,3/14/2024,Routine Check,General
+1377,250,13,12/30/2023,Emergency,Emergency
+1378,349,12,1/11/2024,Routine Check,Diabetes Clinic
+1379,220,5,8/31/2024,Emergency,General
+1380,395,29,6/18/2024,Routine Check,General
+1381,123,17,1/11/2025,Routine Check,Emergency
+1382,468,10,2/24/2024,Routine Check,Diabetes Clinic
+1383,323,8,1/7/2025,Routine Check,Diabetes Clinic
+1384,109,15,10/3/2023,Routine Check,Diabetes Clinic
+1385,272,18,8/5/2024,Emergency,Emergency
+1386,322,20,2/26/2024,Follow-up,Diabetes Clinic
+1387,200,28,2/21/2024,Follow-up,General
+1388,436,21,6/24/2025,Emergency,Emergency
+1389,112,22,9/28/2024,Emergency,Diabetes Clinic
+1390,456,15,11/23/2023,Follow-up,Emergency
+1391,32,4,7/17/2024,Routine Check,Diabetes Clinic
+1392,312,23,9/7/2023,Routine Check,Diabetes Clinic
+1393,282,11,9/10/2023,Follow-up,General
+1394,282,2,8/4/2024,Routine Check,General
+1395,180,19,2/19/2024,Follow-up,Diabetes Clinic
+1396,313,25,6/19/2024,Emergency,Emergency
+1397,380,27,11/27/2023,Emergency,Diabetes Clinic
+1398,273,18,6/27/2025,Follow-up,Diabetes Clinic
+1399,141,14,2/13/2025,Routine Check,General
+1400,234,9,11/4/2023,Follow-up,Diabetes Clinic
+1401,226,1,5/6/2025,Routine Check,Emergency
+1402,406,1,6/13/2024,Routine Check,General
+1403,296,12,8/12/2023,Routine Check,Emergency
+1404,494,21,8/6/2023,Follow-up,General
+1405,499,30,1/22/2025,Emergency,Diabetes Clinic
+1406,335,20,11/19/2024,Routine Check,Emergency
+1407,7,25,5/6/2025,Emergency,General
+1408,300,23,1/26/2025,Routine Check,Emergency
+1409,476,10,7/17/2024,Emergency,Emergency
+1410,362,10,11/7/2023,Follow-up,Diabetes Clinic
+1411,183,4,7/18/2024,Emergency,Emergency
+1412,93,25,8/23/2024,Follow-up,General
+1413,17,6,2/14/2024,Follow-up,Diabetes Clinic
+1414,237,15,5/15/2024,Emergency,Emergency
+1415,427,1,7/15/2025,Emergency,General
+1416,392,12,12/1/2023,Routine Check,Emergency
+1417,83,4,5/28/2024,Follow-up,Diabetes Clinic
+1418,289,4,8/14/2023,Follow-up,General
+1419,331,3,6/21/2025,Routine Check,General
+1420,72,15,3/27/2024,Follow-up,Emergency
+1421,462,28,3/22/2024,Follow-up,Diabetes Clinic
+1422,91,26,6/27/2024,Routine Check,Emergency
+1423,231,16,7/6/2024,Emergency,Diabetes Clinic
+1424,238,3,4/4/2024,Emergency,Emergency
+1425,327,19,1/4/2024,Follow-up,General
+1426,170,13,9/7/2024,Emergency,Diabetes Clinic
+1427,290,12,5/22/2025,Routine Check,General
+1428,205,27,9/17/2023,Emergency,Diabetes Clinic
+1429,494,22,2/9/2024,Follow-up,General
+1430,294,9,9/27/2023,Routine Check,General
+1431,69,8,8/31/2024,Follow-up,Diabetes Clinic
+1432,55,20,3/6/2025,Follow-up,Diabetes Clinic
+1433,397,22,6/15/2024,Routine Check,Emergency
+1434,429,6,5/2/2025,Emergency,Diabetes Clinic
+1435,481,6,3/25/2024,Emergency,Diabetes Clinic
+1436,129,10,7/3/2025,Routine Check,General
+1437,302,25,10/10/2024,Follow-up,General
+1438,170,12,8/26/2024,Follow-up,Diabetes Clinic
+1439,93,7,9/13/2023,Routine Check,Emergency
+1440,227,29,8/6/2024,Follow-up,General
+1441,192,6,5/25/2025,Routine Check,General
+1442,461,20,10/22/2023,Follow-up,General
+1443,483,27,8/12/2023,Emergency,Diabetes Clinic
+1444,473,24,6/30/2024,Follow-up,General
+1445,396,13,4/17/2024,Routine Check,Diabetes Clinic
+1446,71,4,8/27/2023,Follow-up,Diabetes Clinic
+1447,292,30,12/17/2023,Routine Check,Diabetes Clinic
+1448,490,24,9/14/2023,Follow-up,General
+1449,373,1,5/28/2025,Routine Check,General
+1450,410,2,10/8/2023,Emergency,Emergency
+1451,383,30,2/25/2025,Emergency,Emergency
+1452,286,18,11/13/2024,Emergency,Diabetes Clinic
+1453,38,6,1/8/2025,Emergency,General
+1454,497,17,8/10/2024,Emergency,Emergency
+1455,18,8,12/9/2024,Routine Check,Diabetes Clinic
+1456,131,16,1/20/2025,Follow-up,Diabetes Clinic
+1457,266,9,4/3/2024,Follow-up,Diabetes Clinic
+1458,227,27,6/25/2024,Routine Check,Emergency
+1459,42,21,1/2/2024,Follow-up,Emergency
+1460,342,14,9/5/2024,Emergency,Emergency
+1461,256,8,7/19/2024,Follow-up,Diabetes Clinic
+1462,498,10,12/9/2024,Routine Check,Diabetes Clinic
+1463,272,10,6/22/2025,Follow-up,General
+1464,329,19,5/1/2025,Follow-up,Emergency
+1465,70,20,9/4/2024,Routine Check,Diabetes Clinic
+1466,108,20,2/4/2025,Emergency,General
+1467,336,16,7/16/2025,Emergency,General
+1468,245,8,11/15/2024,Routine Check,Emergency
+1469,185,14,6/6/2025,Emergency,Emergency
+1470,142,4,1/16/2024,Routine Check,General
+1471,244,28,5/31/2025,Follow-up,Emergency
+1472,63,24,4/11/2024,Emergency,Emergency
+1473,498,10,11/20/2023,Routine Check,General
+1474,410,14,1/12/2025,Routine Check,Emergency
+1475,130,13,10/15/2023,Follow-up,General
+1476,223,2,10/31/2024,Routine Check,General
+1477,263,16,1/20/2025,Routine Check,General
+1478,476,26,9/8/2024,Routine Check,Emergency
+1479,276,27,2/23/2024,Follow-up,Diabetes Clinic
+1480,160,27,3/19/2024,Emergency,Emergency
+1481,111,8,11/10/2024,Routine Check,Emergency
+1482,85,10,8/31/2023,Routine Check,Emergency
+1483,462,5,6/5/2024,Routine Check,Diabetes Clinic
+1484,27,2,9/5/2023,Routine Check,General
+1485,51,28,10/1/2024,Emergency,Diabetes Clinic
+1486,323,17,5/24/2024,Follow-up,Diabetes Clinic
+1487,436,21,9/9/2023,Follow-up,General
+1488,416,1,4/3/2025,Emergency,Emergency
+1489,449,15,8/18/2024,Routine Check,General
+1490,99,15,11/30/2023,Routine Check,Diabetes Clinic
+1491,423,23,6/9/2024,Follow-up,General
+1492,4,3,2/2/2025,Routine Check,Emergency
+1493,4,12,6/13/2025,Follow-up,Emergency
+1494,449,8,7/23/2024,Routine Check,General
+1495,284,23,3/28/2025,Routine Check,Diabetes Clinic
+1496,295,18,9/25/2023,Routine Check,Emergency
+1497,478,11,6/30/2025,Emergency,General
+1498,309,11,8/18/2024,Emergency,Diabetes Clinic
+1499,144,30,11/6/2024,Emergency,Emergency
+1500,105,5,6/23/2024,Emergency,Diabetes Clinic
+1501,259,12,7/14/2025,Routine Check,General
+1502,388,15,9/1/2023,Emergency,Diabetes Clinic
+1503,3,10,11/24/2023,Routine Check,Emergency
+1504,195,14,6/13/2025,Follow-up,Emergency
+1505,67,20,5/2/2025,Follow-up,Emergency
+1506,172,19,8/10/2023,Follow-up,General
+1507,333,2,10/25/2023,Follow-up,General
+1508,411,5,2/6/2025,Emergency,Diabetes Clinic
+1509,237,6,9/18/2023,Emergency,Diabetes Clinic
+1510,493,25,7/6/2025,Routine Check,General
+1511,395,8,5/5/2025,Emergency,General
+1512,227,24,1/30/2025,Routine Check,Emergency
+1513,409,25,9/12/2023,Emergency,Emergency
+1514,452,28,12/26/2024,Follow-up,Diabetes Clinic
+1515,340,16,9/26/2024,Routine Check,Emergency
+1516,333,8,4/17/2025,Follow-up,Emergency
+1517,392,22,9/4/2023,Routine Check,Diabetes Clinic
+1518,459,19,3/21/2024,Routine Check,Diabetes Clinic
+1519,17,1,10/21/2024,Routine Check,Diabetes Clinic
+1520,494,25,9/27/2024,Routine Check,Emergency
+1521,318,8,5/9/2025,Emergency,General
+1522,117,12,2/10/2025,Emergency,Emergency
+1523,420,9,8/24/2024,Follow-up,Emergency
+1524,161,4,9/29/2023,Emergency,Diabetes Clinic
+1525,247,27,4/25/2025,Routine Check,Diabetes Clinic
+1526,381,30,8/12/2024,Follow-up,Emergency
+1527,276,7,12/24/2024,Follow-up,General
+1528,249,1,10/3/2023,Emergency,Diabetes Clinic
+1529,52,26,8/17/2023,Follow-up,Diabetes Clinic
+1530,194,20,8/9/2024,Emergency,Emergency
+1531,91,17,1/21/2025,Routine Check,Emergency
+1532,481,16,12/13/2023,Follow-up,Diabetes Clinic
+1533,111,13,1/6/2024,Routine Check,General
+1534,434,3,12/24/2023,Emergency,General
+1535,454,1,12/4/2024,Emergency,Emergency
+1536,258,18,3/21/2024,Routine Check,Diabetes Clinic
+1537,500,23,5/20/2025,Emergency,General
+1538,111,23,2/27/2025,Emergency,Diabetes Clinic
+1539,497,28,12/30/2023,Routine Check,General
+1540,403,29,10/6/2024,Emergency,Emergency
+1541,84,14,7/20/2024,Follow-up,Diabetes Clinic
+1542,26,8,5/26/2025,Follow-up,Diabetes Clinic
+1543,291,5,1/21/2025,Emergency,General
+1544,415,19,5/12/2024,Routine Check,Emergency
+1545,228,6,1/18/2024,Follow-up,General
+1546,306,20,2/27/2025,Follow-up,Diabetes Clinic
+1547,292,28,5/7/2025,Routine Check,Diabetes Clinic
+1548,302,4,5/1/2024,Follow-up,General
+1549,184,14,12/16/2024,Routine Check,General
+1550,329,10,9/26/2023,Emergency,Emergency
+1551,85,30,4/15/2025,Follow-up,General
+1552,1,10,3/25/2025,Follow-up,Diabetes Clinic
+1553,457,27,9/14/2024,Follow-up,General
+1554,208,26,9/17/2024,Routine Check,Diabetes Clinic
+1555,333,4,2/11/2025,Follow-up,Diabetes Clinic
+1556,196,18,6/23/2024,Routine Check,Diabetes Clinic
+1557,197,16,1/4/2024,Follow-up,Emergency
+1558,15,3,3/28/2024,Follow-up,General
+1559,50,4,7/26/2024,Routine Check,Diabetes Clinic
+1560,221,12,1/19/2024,Routine Check,Emergency
+1561,38,2,12/5/2024,Emergency,General
+1562,491,18,12/25/2024,Routine Check,Diabetes Clinic
+1563,213,2,12/21/2023,Emergency,Emergency
+1564,295,16,8/19/2024,Follow-up,General
+1565,168,17,7/8/2025,Follow-up,Emergency
+1566,34,9,4/30/2025,Emergency,Diabetes Clinic
+1567,355,10,7/22/2024,Routine Check,Diabetes Clinic
+1568,457,18,2/21/2024,Routine Check,Diabetes Clinic
+1569,218,11,1/26/2025,Follow-up,General
+1570,338,28,4/18/2024,Routine Check,General
+1571,43,20,2/28/2025,Follow-up,Diabetes Clinic
+1572,347,11,6/28/2025,Follow-up,Emergency
+1573,65,16,4/26/2024,Emergency,Emergency
+1574,62,29,9/15/2024,Emergency,Diabetes Clinic
+1575,460,24,3/30/2024,Routine Check,Diabetes Clinic
+1576,122,4,11/25/2024,Emergency,General
+1577,273,18,9/11/2023,Routine Check,Emergency
+1578,381,17,1/11/2024,Routine Check,General
+1579,470,25,1/4/2025,Emergency,Emergency
+1580,383,15,6/13/2025,Emergency,Diabetes Clinic
+1581,27,27,5/13/2025,Emergency,Diabetes Clinic
+1582,170,15,12/8/2024,Emergency,Emergency
+1583,452,27,6/4/2025,Routine Check,General
+1584,377,27,4/27/2025,Follow-up,Diabetes Clinic
+1585,131,14,8/6/2023,Emergency,General
+1586,312,18,1/28/2024,Follow-up,Diabetes Clinic
+1587,439,2,9/26/2024,Emergency,Diabetes Clinic
+1588,180,6,1/23/2025,Emergency,General
+1589,253,15,1/29/2025,Emergency,Diabetes Clinic
+1590,476,16,7/20/2025,Routine Check,Diabetes Clinic
+1591,62,11,10/4/2024,Emergency,Diabetes Clinic
+1592,482,8,2/22/2024,Follow-up,Emergency
+1593,128,17,5/13/2024,Routine Check,General
+1594,121,20,11/8/2024,Follow-up,General
+1595,420,26,11/21/2023,Emergency,General
+1596,152,8,12/2/2023,Follow-up,General
+1597,365,17,6/15/2024,Follow-up,General
+1598,295,18,8/29/2024,Follow-up,Emergency
+1599,87,22,12/20/2023,Routine Check,General
+1600,428,25,10/21/2024,Emergency,Emergency
+1601,461,22,7/18/2025,Follow-up,Diabetes Clinic
+1602,428,4,9/18/2024,Emergency,Emergency
+1603,14,7,11/10/2024,Follow-up,Emergency
+1604,215,6,7/9/2025,Emergency,General
+1605,208,3,1/20/2024,Emergency,Emergency
+1606,186,14,11/19/2024,Follow-up,Emergency
+1607,484,25,4/16/2024,Routine Check,General
+1608,271,12,5/18/2024,Routine Check,Emergency
+1609,303,2,1/5/2024,Routine Check,Emergency
+1610,136,20,4/22/2025,Routine Check,Emergency
+1611,189,22,12/8/2024,Emergency,Emergency
+1612,494,27,4/8/2025,Routine Check,Emergency
+1613,424,16,12/22/2024,Follow-up,Diabetes Clinic
+1614,465,14,10/14/2024,Routine Check,Diabetes Clinic
+1615,221,8,9/22/2024,Follow-up,Emergency
+1616,156,26,11/26/2024,Emergency,Emergency
+1617,136,5,6/21/2025,Routine Check,Emergency
+1618,114,14,10/4/2023,Emergency,General
+1619,495,2,12/10/2023,Routine Check,Emergency
+1620,59,11,1/30/2024,Emergency,Diabetes Clinic
+1621,157,21,1/4/2024,Emergency,General
+1622,14,27,12/4/2023,Emergency,Diabetes Clinic
+1623,158,27,4/6/2024,Follow-up,Diabetes Clinic
+1624,288,11,8/4/2024,Routine Check,Emergency
+1625,413,28,3/27/2024,Routine Check,Emergency
+1626,398,6,6/2/2024,Follow-up,Diabetes Clinic
+1627,435,10,1/11/2024,Follow-up,Emergency
+1628,279,19,3/10/2024,Follow-up,Diabetes Clinic
+1629,205,21,5/9/2025,Routine Check,Emergency
+1630,479,4,1/26/2025,Emergency,General
+1631,23,30,1/7/2024,Emergency,Emergency
+1632,47,12,2/24/2025,Routine Check,Diabetes Clinic
+1633,364,15,6/23/2024,Routine Check,Emergency
+1634,115,22,1/26/2025,Emergency,General
+1635,199,20,2/11/2024,Follow-up,General
+1636,157,27,9/30/2023,Routine Check,General
+1637,233,2,4/22/2025,Emergency,Diabetes Clinic
+1638,188,12,7/19/2025,Follow-up,Diabetes Clinic
+1639,432,1,11/7/2023,Emergency,General
+1640,388,10,8/30/2024,Routine Check,Emergency
+1641,230,30,5/22/2025,Follow-up,General
+1642,458,9,12/2/2023,Follow-up,General
+1643,169,25,10/3/2024,Follow-up,General
+1644,467,19,1/16/2024,Routine Check,General
+1645,37,9,1/9/2024,Follow-up,Emergency
+1646,294,12,4/6/2024,Emergency,Emergency
+1647,441,3,1/14/2024,Routine Check,Diabetes Clinic
+1648,221,18,4/27/2025,Follow-up,Diabetes Clinic
+1649,93,21,9/30/2023,Emergency,Diabetes Clinic
+1650,203,25,6/2/2024,Emergency,Emergency
+1651,240,3,12/26/2023,Routine Check,Diabetes Clinic
+1652,160,22,12/11/2023,Emergency,Diabetes Clinic
+1653,255,11,4/17/2024,Emergency,Diabetes Clinic
+1654,257,2,9/18/2024,Routine Check,Emergency
+1655,300,18,7/3/2024,Routine Check,Diabetes Clinic
+1656,413,13,2/21/2025,Routine Check,Diabetes Clinic
+1657,125,7,11/16/2023,Emergency,Diabetes Clinic
+1658,493,7,11/19/2023,Routine Check,Diabetes Clinic
+1659,241,22,2/11/2024,Follow-up,Diabetes Clinic
+1660,165,15,4/10/2025,Routine Check,Emergency
+1661,15,25,9/15/2023,Emergency,Emergency
+1662,125,24,9/3/2023,Follow-up,General
+1663,462,11,10/29/2024,Emergency,Diabetes Clinic
+1664,2,12,11/30/2023,Follow-up,Emergency
+1665,227,28,10/14/2023,Follow-up,Diabetes Clinic
+1666,396,14,11/17/2023,Follow-up,Emergency
+1667,411,18,2/22/2024,Follow-up,Diabetes Clinic
+1668,266,12,6/28/2024,Emergency,Emergency
+1669,236,4,5/9/2025,Routine Check,Emergency
+1670,229,10,3/22/2025,Follow-up,Diabetes Clinic
+1671,438,15,7/23/2025,Emergency,Emergency
+1672,12,6,9/19/2024,Follow-up,Emergency
+1673,30,20,10/23/2023,Follow-up,General
+1674,239,4,4/20/2025,Follow-up,Emergency
+1675,192,9,10/19/2023,Follow-up,General
+1676,116,9,9/6/2024,Follow-up,General
+1677,82,8,12/4/2023,Emergency,General
+1678,491,1,5/5/2025,Follow-up,General
+1679,103,30,1/10/2025,Follow-up,Diabetes Clinic
+1680,50,29,5/31/2024,Routine Check,Diabetes Clinic
+1681,71,11,3/5/2024,Emergency,Diabetes Clinic
+1682,482,25,7/9/2024,Emergency,Emergency
+1683,490,21,5/22/2024,Emergency,Emergency
+1684,15,9,6/1/2024,Routine Check,Diabetes Clinic
+1685,473,1,9/3/2024,Follow-up,Emergency
+1686,136,10,10/23/2024,Follow-up,Diabetes Clinic
+1687,143,15,6/8/2024,Follow-up,Diabetes Clinic
+1688,311,24,2/4/2025,Follow-up,Diabetes Clinic
+1689,477,2,2/10/2025,Follow-up,Emergency
+1690,190,20,11/17/2024,Routine Check,Emergency
+1691,265,12,2/21/2024,Emergency,Diabetes Clinic
+1692,284,16,8/12/2024,Follow-up,Emergency
+1693,289,7,3/23/2025,Routine Check,General
+1694,329,15,7/9/2025,Routine Check,General
+1695,339,15,8/25/2023,Routine Check,General
+1696,398,6,10/3/2024,Follow-up,Emergency
+1697,457,24,11/3/2024,Emergency,Emergency
+1698,283,21,1/11/2025,Routine Check,General
+1699,106,9,8/1/2024,Routine Check,General
+1700,424,29,12/15/2023,Emergency,Emergency
+1701,311,3,5/17/2025,Follow-up,General
+1702,486,1,1/28/2024,Follow-up,Emergency
+1703,270,10,10/30/2024,Routine Check,General
+1704,134,19,8/9/2023,Routine Check,Diabetes Clinic
+1705,40,30,9/11/2023,Routine Check,Emergency
+1706,154,17,9/1/2023,Routine Check,Diabetes Clinic
+1707,216,17,7/21/2024,Emergency,Diabetes Clinic
+1708,25,11,5/28/2024,Emergency,Emergency
+1709,421,25,6/23/2025,Follow-up,Diabetes Clinic
+1710,177,12,10/19/2024,Emergency,General
+1711,125,8,10/30/2024,Emergency,General
+1712,46,12,8/1/2025,Emergency,Emergency
+1713,333,1,2/6/2025,Routine Check,Emergency
+1714,22,9,1/1/2025,Follow-up,General
+1715,117,25,4/13/2024,Follow-up,Emergency
+1716,361,27,10/26/2023,Follow-up,Emergency
+1717,153,27,6/11/2025,Follow-up,Emergency
+1718,68,10,10/21/2024,Routine Check,Emergency
+1719,179,4,5/26/2025,Emergency,Emergency
+1720,212,12,8/9/2024,Emergency,Diabetes Clinic
+1721,210,5,8/11/2023,Follow-up,General
+1722,169,2,2/7/2025,Routine Check,Diabetes Clinic
+1723,365,5,4/1/2024,Follow-up,General
+1724,334,26,7/20/2025,Follow-up,General
+1725,465,2,1/22/2025,Follow-up,General
+1726,293,6,7/23/2025,Follow-up,Diabetes Clinic
+1727,378,26,9/20/2023,Follow-up,Emergency
+1728,49,30,10/6/2023,Routine Check,Emergency
+1729,76,24,2/19/2025,Routine Check,Diabetes Clinic
+1730,40,3,7/31/2025,Follow-up,Diabetes Clinic
+1731,265,19,9/25/2024,Routine Check,General
+1732,393,24,12/24/2023,Emergency,Emergency
+1733,288,20,9/15/2023,Follow-up,Emergency
+1734,312,7,3/11/2025,Emergency,Diabetes Clinic
+1735,463,8,8/1/2025,Follow-up,Emergency
+1736,245,7,3/26/2025,Routine Check,General
+1737,163,15,9/15/2023,Follow-up,General
+1738,101,30,2/26/2024,Follow-up,Emergency
+1739,131,9,8/13/2024,Follow-up,General
+1740,477,10,8/19/2024,Emergency,General
+1741,389,18,5/10/2024,Routine Check,Diabetes Clinic
+1742,265,16,12/16/2024,Routine Check,Emergency
+1743,306,11,8/12/2024,Emergency,Diabetes Clinic
+1744,479,19,5/3/2025,Follow-up,Emergency
+1745,52,8,7/21/2024,Emergency,Diabetes Clinic
+1746,248,23,4/29/2025,Routine Check,General
+1747,228,14,4/24/2025,Emergency,General
+1748,333,9,1/3/2025,Follow-up,Diabetes Clinic
+1749,397,3,4/18/2024,Routine Check,Diabetes Clinic
+1750,380,28,8/28/2024,Follow-up,Emergency
+1751,168,14,7/25/2024,Routine Check,General
+1752,243,17,2/7/2025,Routine Check,Diabetes Clinic
+1753,429,2,1/29/2025,Routine Check,Emergency
+1754,368,20,7/3/2025,Routine Check,Emergency
+1755,122,22,1/24/2024,Routine Check,General
+1756,69,13,6/5/2024,Emergency,General
+1757,217,18,9/6/2023,Follow-up,Diabetes Clinic
+1758,24,19,10/3/2023,Follow-up,Emergency
+1759,149,3,11/14/2024,Emergency,General
+1760,345,13,9/3/2024,Routine Check,Diabetes Clinic
+1761,151,2,2/4/2024,Routine Check,Diabetes Clinic
+1762,467,26,3/28/2024,Emergency,Diabetes Clinic
+1763,395,21,1/25/2024,Emergency,Diabetes Clinic
+1764,197,26,6/16/2025,Routine Check,Diabetes Clinic
+1765,367,14,1/4/2025,Routine Check,Diabetes Clinic
+1766,467,11,2/25/2025,Follow-up,Diabetes Clinic
+1767,365,3,6/11/2025,Routine Check,General
+1768,241,5,9/28/2024,Emergency,General
+1769,258,1,10/2/2024,Routine Check,General
+1770,283,27,7/25/2024,Follow-up,Diabetes Clinic
+1771,448,23,1/1/2025,Follow-up,Emergency
+1772,433,30,5/17/2025,Emergency,Diabetes Clinic
+1773,320,28,7/14/2025,Routine Check,General
+1774,245,9,2/28/2025,Routine Check,Diabetes Clinic
+1775,93,23,4/2/2024,Emergency,Diabetes Clinic
+1776,189,13,10/10/2023,Follow-up,Diabetes Clinic
+1777,475,14,1/28/2024,Follow-up,Emergency
+1778,398,19,8/21/2023,Follow-up,Emergency
+1779,42,25,5/9/2025,Routine Check,General
+1780,445,8,12/14/2023,Emergency,General
+1781,78,12,9/25/2023,Follow-up,Diabetes Clinic
+1782,34,28,10/29/2023,Follow-up,General
+1783,270,20,2/6/2024,Routine Check,Diabetes Clinic
+1784,337,5,12/20/2024,Follow-up,Diabetes Clinic
+1785,231,16,8/26/2023,Routine Check,General
+1786,118,5,5/16/2024,Routine Check,Emergency
+1787,289,24,4/6/2025,Routine Check,General
+1788,457,27,1/9/2025,Emergency,General
+1789,489,8,11/29/2024,Routine Check,Emergency
+1790,216,27,7/14/2025,Emergency,Emergency
+1791,121,7,9/1/2024,Follow-up,General
+1792,143,10,8/12/2024,Emergency,Emergency
+1793,341,12,7/19/2025,Follow-up,Diabetes Clinic
+1794,172,8,8/5/2024,Routine Check,Emergency
+1795,219,2,3/4/2024,Emergency,Diabetes Clinic
+1796,408,24,11/21/2024,Routine Check,Emergency
+1797,107,21,8/15/2023,Emergency,General
+1798,256,21,8/3/2025,Routine Check,Diabetes Clinic
+1799,123,16,10/5/2024,Emergency,Diabetes Clinic
+1800,99,26,9/14/2023,Routine Check,General
+1801,321,24,12/12/2023,Emergency,Diabetes Clinic
+1802,195,22,6/11/2024,Routine Check,Diabetes Clinic
+1803,33,25,7/14/2024,Follow-up,General
+1804,438,19,12/19/2024,Routine Check,Diabetes Clinic
+1805,253,27,9/12/2024,Routine Check,General
+1806,350,25,3/4/2025,Emergency,General
+1807,475,4,5/2/2025,Routine Check,Emergency
+1808,486,12,10/13/2023,Routine Check,General
+1809,458,20,11/21/2024,Emergency,Diabetes Clinic
+1810,493,20,9/6/2023,Routine Check,General
+1811,391,1,5/17/2024,Follow-up,Diabetes Clinic
+1812,439,3,10/4/2024,Routine Check,Emergency
+1813,464,6,10/1/2024,Follow-up,General
+1814,328,16,3/21/2024,Emergency,General
+1815,92,29,4/3/2025,Routine Check,Emergency
+1816,394,29,3/31/2024,Emergency,Emergency
+1817,43,14,11/24/2023,Follow-up,General
+1818,240,6,11/9/2024,Follow-up,General
+1819,2,17,1/1/2025,Emergency,General
+1820,255,7,9/23/2023,Emergency,Diabetes Clinic
+1821,326,15,4/5/2024,Routine Check,Diabetes Clinic
+1822,119,13,9/9/2024,Emergency,Diabetes Clinic
+1823,331,22,11/4/2024,Emergency,General
+1824,50,19,12/11/2024,Follow-up,Diabetes Clinic
+1825,292,25,3/4/2025,Follow-up,General
+1826,337,20,12/17/2023,Follow-up,Emergency
+1827,319,22,11/2/2024,Routine Check,Emergency
+1828,144,5,6/21/2024,Follow-up,Emergency
+1829,246,27,1/10/2024,Emergency,Diabetes Clinic
+1830,433,28,2/15/2025,Routine Check,Emergency
+1831,393,30,5/14/2024,Emergency,Emergency
+1832,123,24,9/3/2023,Routine Check,Diabetes Clinic
+1833,324,13,2/27/2024,Follow-up,General
+1834,69,29,3/29/2024,Routine Check,General
+1835,482,11,2/21/2025,Routine Check,Emergency
+1836,429,5,5/18/2024,Emergency,Emergency
+1837,65,6,5/29/2024,Follow-up,General
+1838,395,27,2/28/2024,Follow-up,Diabetes Clinic
+1839,471,4,5/8/2024,Routine Check,Diabetes Clinic
+1840,193,3,8/3/2025,Follow-up,General
+1841,348,24,9/14/2023,Follow-up,Diabetes Clinic
+1842,164,6,11/14/2024,Follow-up,General
+1843,224,30,8/27/2023,Emergency,Emergency
+1844,340,17,5/4/2024,Follow-up,General
+1845,400,19,2/28/2025,Routine Check,Emergency
+1846,226,19,9/13/2023,Follow-up,Emergency
+1847,353,8,10/3/2023,Emergency,General
+1848,253,4,11/30/2023,Routine Check,Emergency
+1849,289,21,4/9/2024,Emergency,General
+1850,359,18,11/11/2023,Follow-up,Emergency
+1851,422,6,9/1/2023,Routine Check,Diabetes Clinic
+1852,324,18,7/22/2025,Follow-up,General
+1853,471,20,5/27/2024,Follow-up,Emergency
+1854,468,1,3/20/2025,Emergency,Emergency
+1855,47,27,3/22/2025,Emergency,Emergency
+1856,466,15,8/4/2025,Emergency,General
+1857,54,9,5/18/2024,Routine Check,General
+1858,259,30,7/27/2024,Routine Check,Diabetes Clinic
+1859,95,18,10/24/2023,Routine Check,Diabetes Clinic
+1860,163,22,6/3/2025,Follow-up,Emergency
+1861,266,26,5/24/2025,Emergency,General
+1862,370,30,6/19/2025,Follow-up,Emergency
+1863,127,6,6/27/2024,Emergency,Emergency
+1864,90,29,9/11/2024,Emergency,Emergency
+1865,24,28,2/19/2025,Routine Check,Emergency
+1866,315,21,9/23/2024,Routine Check,General
+1867,20,15,9/28/2024,Emergency,General
+1868,262,6,8/26/2023,Follow-up,General
+1869,398,14,9/11/2024,Routine Check,Diabetes Clinic
+1870,323,4,4/1/2025,Follow-up,Emergency
+1871,17,8,4/25/2024,Follow-up,Diabetes Clinic
+1872,472,14,6/24/2024,Emergency,Diabetes Clinic
+1873,271,24,6/23/2024,Routine Check,General
+1874,424,10,3/1/2024,Routine Check,Emergency
+1875,4,30,8/2/2025,Follow-up,Emergency
+1876,72,9,5/16/2025,Follow-up,Emergency
+1877,498,6,3/26/2024,Follow-up,Emergency
+1878,497,13,1/14/2024,Routine Check,General
+1879,24,6,11/25/2023,Routine Check,Emergency
+1880,143,19,2/26/2024,Emergency,Emergency
+1881,105,15,8/14/2023,Emergency,Diabetes Clinic
+1882,44,13,3/5/2024,Routine Check,Emergency
+1883,420,2,11/17/2023,Follow-up,Emergency
+1884,211,30,6/5/2024,Emergency,General
+1885,359,27,4/1/2025,Follow-up,Emergency
+1886,459,16,5/3/2025,Follow-up,Emergency
+1887,387,3,7/14/2025,Follow-up,General
+1888,326,26,6/1/2025,Follow-up,Diabetes Clinic
+1889,426,20,11/7/2023,Emergency,General
+1890,30,13,2/23/2025,Follow-up,Emergency
+1891,416,3,4/11/2024,Follow-up,Diabetes Clinic
+1892,34,3,10/27/2024,Emergency,Emergency
+1893,291,26,2/1/2024,Follow-up,Emergency
+1894,232,7,7/17/2024,Emergency,General
+1895,155,24,1/15/2024,Follow-up,Emergency
+1896,97,11,6/15/2025,Follow-up,General
+1897,305,3,4/22/2024,Emergency,Emergency
+1898,215,24,4/11/2025,Follow-up,Emergency
+1899,450,10,5/15/2025,Routine Check,Emergency
+1900,217,8,2/6/2024,Follow-up,Emergency
+1901,202,5,1/6/2024,Routine Check,Diabetes Clinic
+1902,489,22,6/6/2024,Routine Check,General
+1903,115,4,9/10/2024,Routine Check,Diabetes Clinic
+1904,157,18,7/14/2025,Follow-up,Emergency
+1905,9,12,4/5/2024,Routine Check,Emergency
+1906,233,17,3/20/2024,Emergency,General
+1907,394,1,2/12/2024,Routine Check,Diabetes Clinic
+1908,229,10,9/3/2023,Emergency,Diabetes Clinic
+1909,38,13,11/18/2024,Follow-up,General
+1910,360,19,12/12/2023,Follow-up,Emergency
+1911,129,22,4/11/2024,Emergency,General
+1912,161,23,2/8/2025,Follow-up,General
+1913,308,11,5/7/2024,Follow-up,Emergency
+1914,455,2,2/3/2024,Emergency,General
+1915,1,28,12/24/2024,Follow-up,Emergency
+1916,29,25,6/1/2024,Follow-up,Emergency
+1917,58,2,3/12/2024,Follow-up,Emergency
+1918,97,16,3/11/2025,Emergency,Emergency
+1919,199,14,1/3/2024,Emergency,General
+1920,333,2,6/13/2024,Emergency,Emergency
+1921,233,5,7/21/2024,Follow-up,Emergency
+1922,16,22,1/21/2024,Routine Check,Diabetes Clinic
+1923,309,11,3/15/2025,Emergency,General
+1924,171,20,12/31/2024,Emergency,Diabetes Clinic
+1925,52,14,12/6/2024,Routine Check,General
+1926,360,8,10/23/2024,Emergency,Diabetes Clinic
+1927,275,4,3/26/2024,Follow-up,General
+1928,303,13,8/29/2024,Follow-up,Diabetes Clinic
+1929,109,15,3/27/2024,Emergency,Diabetes Clinic
+1930,30,21,11/2/2024,Emergency,Diabetes Clinic
+1931,409,1,5/15/2024,Routine Check,Emergency
+1932,207,27,4/6/2025,Follow-up,Diabetes Clinic
+1933,141,14,8/26/2023,Follow-up,General
+1934,452,25,4/17/2025,Emergency,General
+1935,181,12,3/5/2024,Emergency,General
+1936,286,16,4/7/2025,Follow-up,Emergency
+1937,78,7,5/13/2025,Follow-up,Diabetes Clinic
+1938,480,11,10/16/2024,Emergency,Diabetes Clinic
+1939,203,25,11/5/2023,Follow-up,General
+1940,333,23,2/14/2024,Follow-up,Emergency
+1941,26,21,9/19/2024,Routine Check,General
+1942,106,26,8/21/2023,Follow-up,Diabetes Clinic
+1943,6,3,6/19/2025,Follow-up,General
+1944,462,16,2/3/2025,Follow-up,Emergency
+1945,372,20,2/10/2024,Emergency,Emergency
+1946,376,25,10/29/2024,Emergency,Diabetes Clinic
+1947,346,17,10/22/2023,Routine Check,Emergency
+1948,175,23,8/21/2023,Emergency,Diabetes Clinic
+1949,367,22,3/11/2024,Emergency,Emergency
+1950,283,10,9/21/2024,Follow-up,General
+1951,112,1,12/29/2024,Follow-up,Emergency
+1952,312,8,8/31/2023,Routine Check,Emergency
+1953,124,13,6/8/2024,Emergency,Emergency
+1954,130,7,7/6/2025,Follow-up,Diabetes Clinic
+1955,114,30,1/1/2025,Routine Check,General
+1956,332,14,9/30/2023,Routine Check,Diabetes Clinic
+1957,15,3,3/7/2025,Emergency,Emergency
+1958,351,1,8/22/2023,Follow-up,General
+1959,78,16,8/13/2024,Emergency,Emergency
+1960,56,13,3/5/2024,Routine Check,Diabetes Clinic
+1961,73,1,5/12/2025,Routine Check,Diabetes Clinic
+1962,187,18,7/22/2025,Emergency,General
+1963,169,28,10/20/2024,Routine Check,Diabetes Clinic
+1964,266,7,5/26/2025,Follow-up,Emergency
+1965,237,22,9/26/2023,Emergency,Emergency
+1966,475,16,3/22/2025,Routine Check,Emergency
+1967,300,16,9/17/2023,Follow-up,General
+1968,475,14,7/31/2024,Emergency,Emergency
+1969,305,14,12/24/2024,Emergency,General
+1970,60,26,10/25/2024,Routine Check,General
+1971,381,9,12/4/2023,Emergency,Diabetes Clinic
+1972,263,12,10/8/2024,Emergency,General
+1973,194,5,3/4/2025,Routine Check,Diabetes Clinic
+1974,31,2,12/23/2023,Routine Check,General
+1975,473,6,6/5/2024,Routine Check,General
+1976,300,27,10/20/2023,Routine Check,Diabetes Clinic
+1977,327,12,8/19/2024,Routine Check,Emergency
+1978,482,9,4/5/2025,Follow-up,General
+1979,303,12,4/27/2025,Routine Check,Emergency
+1980,147,15,11/12/2024,Routine Check,Emergency
+1981,91,4,2/4/2024,Routine Check,General
+1982,491,5,9/17/2024,Follow-up,Emergency
+1983,45,29,5/16/2024,Routine Check,Emergency
+1984,310,24,7/18/2024,Emergency,Diabetes Clinic
+1985,24,2,7/5/2024,Routine Check,Emergency
+1986,247,2,9/19/2024,Routine Check,Diabetes Clinic
+1987,223,10,10/2/2023,Emergency,Diabetes Clinic
+1988,38,17,6/18/2024,Follow-up,General
+1989,313,18,12/9/2023,Routine Check,Diabetes Clinic
+1990,111,24,2/5/2024,Follow-up,Emergency
+1991,31,14,10/7/2023,Routine Check,General
+1992,469,17,4/13/2025,Routine Check,General
+1993,276,24,5/28/2024,Emergency,Diabetes Clinic
+1994,369,21,8/9/2024,Follow-up,Emergency
+1995,333,21,7/23/2025,Routine Check,Emergency
+1996,467,11,8/9/2024,Emergency,General
+1997,158,20,3/3/2025,Routine Check,Diabetes Clinic
+1998,456,30,2/18/2024,Emergency,Diabetes Clinic
+1999,44,20,8/29/2023,Follow-up,Emergency
+2000,273,7,1/26/2024,Emergency,Diabetes Clinic
+2001,477,5,9/23/2024,Routine Check,Diabetes Clinic
+2002,261,11,10/29/2024,Follow-up,General
+2003,43,27,4/30/2025,Emergency,General
+2004,449,14,3/8/2024,Routine Check,Diabetes Clinic
+2005,87,25,5/7/2025,Routine Check,General
+2006,407,30,7/9/2024,Emergency,General
+2007,408,24,8/29/2024,Routine Check,Emergency
+2008,155,6,9/11/2024,Routine Check,Diabetes Clinic
+2009,32,15,6/4/2024,Emergency,Diabetes Clinic
+2010,72,4,11/8/2024,Emergency,Diabetes Clinic
+2011,316,4,1/25/2024,Routine Check,Diabetes Clinic
+2012,14,3,11/26/2023,Emergency,General
+2013,150,3,12/19/2023,Emergency,Emergency
+2014,460,21,6/19/2025,Follow-up,Emergency
+2015,463,11,3/20/2024,Emergency,Diabetes Clinic
+2016,234,16,10/6/2024,Follow-up,General
+2017,304,10,1/4/2025,Follow-up,General
+2018,107,5,4/12/2025,Follow-up,Diabetes Clinic
+2019,399,6,6/21/2024,Follow-up,General
+2020,44,16,6/18/2025,Routine Check,General
+2021,181,20,9/10/2023,Emergency,Diabetes Clinic
+2022,274,23,4/5/2024,Follow-up,General
+2023,202,25,5/26/2025,Routine Check,Emergency
+2024,319,25,8/2/2024,Emergency,Diabetes Clinic
+2025,436,7,2/3/2024,Emergency,Emergency
+2026,181,19,7/18/2024,Routine Check,Emergency
+2027,261,30,8/3/2024,Emergency,Diabetes Clinic
+2028,243,28,12/1/2024,Follow-up,Diabetes Clinic
+2029,208,27,12/18/2024,Follow-up,General
+2030,319,9,6/22/2024,Routine Check,Emergency
+2031,430,21,12/30/2024,Routine Check,Diabetes Clinic
+2032,473,21,6/8/2025,Routine Check,General
+2033,230,17,6/26/2025,Follow-up,Emergency
+2034,303,16,4/8/2025,Routine Check,Diabetes Clinic
+2035,354,15,4/3/2024,Routine Check,Emergency
+2036,371,8,3/6/2024,Follow-up,Diabetes Clinic
+2037,37,13,10/29/2023,Emergency,Emergency
+2038,488,1,6/26/2024,Follow-up,Emergency
+2039,138,22,12/24/2024,Emergency,Diabetes Clinic
+2040,198,11,2/19/2025,Routine Check,General
+2041,8,20,12/18/2023,Routine Check,Emergency
+2042,36,11,3/19/2024,Routine Check,General
+2043,105,27,7/13/2025,Emergency,Diabetes Clinic
+2044,123,10,9/1/2024,Routine Check,Emergency
+2045,255,30,11/27/2024,Emergency,Diabetes Clinic
+2046,428,19,5/28/2025,Routine Check,General
+2047,129,4,11/14/2024,Routine Check,General
+2048,344,17,1/28/2024,Follow-up,Diabetes Clinic
+2049,212,14,1/30/2024,Routine Check,Emergency
+2050,311,13,10/24/2023,Follow-up,General
+2051,127,20,10/27/2023,Emergency,Diabetes Clinic
+2052,408,4,10/26/2023,Routine Check,Diabetes Clinic
+2053,338,24,4/25/2025,Routine Check,Diabetes Clinic
+2054,187,1,7/11/2025,Follow-up,Diabetes Clinic
+2055,265,5,7/10/2024,Emergency,Emergency
+2056,418,17,9/17/2023,Emergency,Emergency
+2057,433,12,3/5/2024,Emergency,General
+2058,442,20,5/26/2025,Routine Check,General
+2059,247,10,5/2/2024,Emergency,Emergency
+2060,447,4,6/4/2024,Routine Check,Emergency
+2061,89,7,10/27/2024,Routine Check,General
+2062,431,19,3/28/2024,Routine Check,Emergency
+2063,497,18,9/19/2024,Emergency,Emergency
+2064,323,8,2/11/2024,Follow-up,Emergency
+2065,469,3,7/20/2025,Emergency,Diabetes Clinic
+2066,79,22,7/10/2024,Follow-up,General
+2067,482,20,11/30/2023,Emergency,Diabetes Clinic
+2068,466,3,5/26/2024,Emergency,Emergency
+2069,187,9,2/9/2025,Emergency,Diabetes Clinic
+2070,125,5,7/1/2025,Routine Check,General
+2071,147,26,3/5/2024,Routine Check,General
+2072,318,5,5/13/2024,Follow-up,Diabetes Clinic
+2073,328,27,9/27/2023,Follow-up,General
+2074,183,6,4/16/2025,Routine Check,Diabetes Clinic
+2075,123,18,9/13/2024,Routine Check,Emergency
+2076,252,21,5/20/2024,Follow-up,Diabetes Clinic
+2077,221,4,10/30/2024,Emergency,General
+2078,273,6,5/27/2024,Routine Check,General
+2079,295,4,6/24/2025,Emergency,Diabetes Clinic
+2080,311,9,11/18/2024,Follow-up,Emergency
+2081,232,10,9/5/2024,Routine Check,Emergency
+2082,277,29,11/14/2023,Follow-up,Emergency
+2083,375,23,11/20/2023,Emergency,General
+2084,499,7,3/24/2024,Emergency,Diabetes Clinic
+2085,146,16,2/2/2024,Routine Check,General
+2086,345,9,11/18/2023,Emergency,Diabetes Clinic
+2087,273,11,7/29/2024,Emergency,Emergency
+2088,266,14,1/21/2025,Emergency,General
+2089,405,4,4/19/2024,Emergency,Emergency
+2090,341,24,7/23/2025,Emergency,General
+2091,133,28,10/25/2024,Routine Check,General
+2092,69,26,1/19/2024,Follow-up,Diabetes Clinic
+2093,51,29,1/11/2024,Follow-up,Emergency
+2094,2,11,3/9/2025,Follow-up,General
+2095,25,8,1/4/2025,Follow-up,Emergency
+2096,267,1,6/13/2025,Routine Check,Emergency
+2097,123,7,10/11/2023,Emergency,General
+2098,452,18,12/14/2023,Emergency,General
+2099,328,26,2/29/2024,Follow-up,Emergency
+2100,312,26,9/7/2024,Routine Check,Emergency
+2101,226,22,10/3/2023,Follow-up,Diabetes Clinic
+2102,427,16,3/8/2024,Follow-up,Diabetes Clinic
+2103,297,22,4/18/2024,Follow-up,Diabetes Clinic
+2104,306,4,1/5/2025,Emergency,Emergency
+2105,144,29,10/8/2024,Follow-up,Emergency
+2106,132,1,12/1/2024,Routine Check,Diabetes Clinic
+2107,85,15,5/26/2025,Routine Check,Emergency
+2108,218,12,9/8/2024,Emergency,Emergency
+2109,119,2,4/9/2024,Follow-up,General
+2110,275,22,5/28/2024,Follow-up,Diabetes Clinic
+2111,335,17,3/23/2025,Routine Check,General
+2112,7,16,7/29/2024,Emergency,Diabetes Clinic
+2113,359,27,2/13/2025,Emergency,Emergency
+2114,405,25,7/6/2024,Routine Check,General
+2115,491,16,5/11/2025,Follow-up,General
+2116,257,21,2/28/2025,Emergency,Emergency
+2117,163,1,12/28/2023,Emergency,Diabetes Clinic
+2118,414,17,5/15/2025,Routine Check,General
+2119,78,6,9/11/2023,Emergency,General
+2120,228,5,4/6/2024,Follow-up,Emergency
+2121,207,23,4/1/2025,Emergency,Diabetes Clinic
+2122,386,30,3/7/2024,Follow-up,General
+2123,87,23,2/23/2025,Follow-up,Emergency
+2124,173,27,4/7/2024,Follow-up,General
+2125,19,24,3/17/2024,Emergency,General
+2126,386,3,8/31/2024,Routine Check,Diabetes Clinic
+2127,43,25,6/1/2025,Emergency,Diabetes Clinic
+2128,494,10,8/20/2024,Routine Check,Diabetes Clinic
+2129,402,27,1/11/2025,Routine Check,General
+2130,90,18,3/26/2024,Follow-up,General
+2131,216,4,12/18/2023,Routine Check,Emergency
+2132,119,3,9/14/2024,Routine Check,Diabetes Clinic
+2133,238,29,3/22/2025,Follow-up,General
+2134,224,18,1/30/2024,Routine Check,Diabetes Clinic
+2135,23,7,8/1/2025,Emergency,General
+2136,85,14,10/23/2024,Routine Check,Diabetes Clinic
+2137,472,9,3/29/2025,Follow-up,Emergency
+2138,252,28,6/13/2024,Emergency,General
+2139,146,17,2/12/2024,Follow-up,Emergency
+2140,213,12,5/22/2025,Follow-up,Diabetes Clinic
+2141,264,25,8/4/2025,Routine Check,General
+2142,297,11,8/21/2024,Routine Check,Diabetes Clinic
+2143,366,19,9/22/2024,Follow-up,General
+2144,398,10,8/29/2024,Emergency,Emergency
+2145,361,9,1/19/2025,Routine Check,Diabetes Clinic
+2146,42,25,5/18/2025,Emergency,Emergency
+2147,123,6,4/8/2025,Follow-up,General
+2148,144,3,6/14/2024,Routine Check,Diabetes Clinic
+2149,328,4,2/24/2025,Routine Check,General
+2150,421,2,10/13/2024,Follow-up,Diabetes Clinic
+2151,468,5,1/2/2025,Follow-up,General
+2152,490,6,8/1/2025,Routine Check,Emergency
+2153,391,9,9/28/2024,Follow-up,Emergency
+2154,493,20,10/21/2024,Follow-up,Emergency
+2155,211,9,8/17/2023,Emergency,Diabetes Clinic
+2156,21,11,4/21/2025,Follow-up,Diabetes Clinic
+2157,29,23,12/30/2024,Emergency,General
+2158,466,22,11/25/2024,Routine Check,General
+2159,285,17,12/21/2023,Routine Check,Emergency
+2160,174,25,3/18/2024,Emergency,General
+2161,250,15,2/13/2025,Routine Check,General
+2162,443,26,3/7/2024,Follow-up,Diabetes Clinic
+2163,132,24,11/19/2024,Follow-up,General
+2164,185,29,9/27/2024,Routine Check,Emergency
+2165,252,11,8/4/2025,Routine Check,Emergency
+2166,75,10,7/4/2024,Routine Check,General
+2167,18,14,8/12/2023,Emergency,Emergency
+2168,357,10,8/13/2023,Follow-up,General
+2169,398,1,11/22/2023,Emergency,General
+2170,19,7,10/1/2024,Follow-up,Emergency
+2171,267,4,1/20/2025,Emergency,Emergency
+2172,118,5,4/4/2024,Routine Check,Diabetes Clinic
+2173,399,29,11/21/2024,Routine Check,Diabetes Clinic
+2174,384,29,7/31/2024,Emergency,Diabetes Clinic
+2175,427,17,8/2/2024,Routine Check,Diabetes Clinic
+2176,182,2,7/23/2024,Emergency,Diabetes Clinic
+2177,358,18,7/13/2024,Emergency,Diabetes Clinic
+2178,314,3,11/9/2024,Emergency,General
+2179,299,17,2/14/2024,Emergency,Diabetes Clinic
+2180,105,7,12/28/2024,Emergency,Diabetes Clinic
+2181,253,10,3/8/2024,Emergency,Emergency
+2182,123,24,8/1/2025,Emergency,Diabetes Clinic
+2183,164,5,2/16/2025,Routine Check,Diabetes Clinic
+2184,376,30,6/23/2025,Follow-up,Emergency
+2185,46,3,10/9/2023,Routine Check,Emergency
+2186,210,27,1/18/2025,Follow-up,Emergency
+2187,267,30,8/13/2023,Emergency,Emergency
+2188,227,8,7/21/2025,Follow-up,Emergency
+2189,227,20,12/11/2023,Emergency,Diabetes Clinic
+2190,408,6,4/3/2024,Follow-up,General
+2191,143,17,3/27/2024,Follow-up,Emergency
+2192,17,8,8/25/2024,Emergency,Diabetes Clinic
+2193,463,12,6/4/2025,Routine Check,Emergency
+2194,419,16,12/18/2024,Follow-up,Emergency
+2195,442,26,5/14/2024,Emergency,Emergency
+2196,444,4,11/11/2024,Follow-up,Diabetes Clinic
+2197,177,28,4/14/2025,Follow-up,Emergency
+2198,240,26,2/28/2025,Emergency,Emergency
+2199,90,10,5/23/2025,Emergency,Diabetes Clinic
+2200,147,9,5/3/2024,Routine Check,Diabetes Clinic
+2201,77,30,1/4/2025,Emergency,Diabetes Clinic
+2202,238,9,6/9/2024,Follow-up,Diabetes Clinic
+2203,148,1,3/12/2024,Emergency,Emergency
+2204,113,2,7/8/2025,Emergency,Emergency
+2205,198,6,10/9/2024,Follow-up,Diabetes Clinic
+2206,117,14,10/15/2024,Follow-up,General
+2207,216,29,6/27/2025,Emergency,Emergency
+2208,110,25,10/29/2023,Follow-up,Emergency
+2209,248,9,8/31/2023,Routine Check,General
+2210,318,4,10/24/2024,Routine Check,Diabetes Clinic
+2211,457,8,12/13/2024,Follow-up,General
+2212,183,24,1/18/2025,Follow-up,Emergency
+2213,34,9,2/12/2024,Routine Check,Diabetes Clinic
+2214,425,15,4/23/2025,Follow-up,Emergency
+2215,195,5,3/15/2025,Follow-up,Emergency
+2216,132,3,3/26/2025,Routine Check,Diabetes Clinic
+2217,159,26,6/1/2024,Emergency,Diabetes Clinic
+2218,412,11,9/20/2024,Routine Check,Diabetes Clinic
+2219,64,14,7/24/2025,Follow-up,Emergency
+2220,19,1,8/19/2023,Emergency,Diabetes Clinic
+2221,236,14,1/9/2024,Follow-up,General
+2222,110,4,3/17/2025,Follow-up,Emergency
+2223,426,7,6/20/2024,Emergency,Emergency
+2224,136,19,9/10/2023,Routine Check,General
+2225,372,11,4/18/2024,Follow-up,Emergency
+2226,171,19,4/15/2024,Routine Check,General
+2227,206,3,3/25/2024,Emergency,Diabetes Clinic
+2228,495,9,11/6/2023,Emergency,General
+2229,81,19,5/7/2024,Routine Check,Diabetes Clinic
+2230,249,23,10/21/2023,Follow-up,General
+2231,50,9,1/6/2024,Follow-up,Diabetes Clinic
+2232,406,9,5/9/2025,Emergency,General
+2233,167,2,7/27/2024,Routine Check,Emergency
+2234,29,9,6/14/2025,Routine Check,General
+2235,133,29,2/29/2024,Emergency,Diabetes Clinic
+2236,171,20,10/10/2023,Emergency,Diabetes Clinic
+2237,262,22,3/13/2024,Emergency,Emergency
+2238,136,4,7/26/2024,Routine Check,Diabetes Clinic
+2239,38,1,5/15/2024,Emergency,Diabetes Clinic
+2240,23,26,8/15/2023,Follow-up,Emergency
+2241,363,27,12/2/2023,Routine Check,General
+2242,55,8,9/7/2023,Follow-up,Diabetes Clinic
+2243,310,23,10/11/2023,Follow-up,General
+2244,439,24,11/5/2024,Routine Check,Emergency
+2245,4,21,3/31/2024,Emergency,General
+2246,82,4,6/7/2025,Emergency,Diabetes Clinic
+2247,14,13,11/6/2023,Routine Check,Emergency
+2248,78,14,12/4/2024,Emergency,Emergency
+2249,130,8,11/5/2023,Routine Check,General
+2250,327,14,9/13/2024,Follow-up,Diabetes Clinic
+2251,299,25,6/16/2024,Follow-up,General
+2252,59,28,3/29/2025,Routine Check,General
+2253,266,8,12/21/2024,Routine Check,Emergency
+2254,447,30,11/18/2023,Routine Check,Emergency
+2255,271,9,10/15/2023,Emergency,General
+2256,110,15,10/23/2023,Follow-up,General
+2257,87,27,4/15/2024,Follow-up,Diabetes Clinic
+2258,109,24,2/10/2024,Emergency,Diabetes Clinic
+2259,111,24,9/30/2023,Emergency,General
+2260,447,26,7/11/2024,Follow-up,General
+2261,287,27,8/26/2024,Routine Check,Diabetes Clinic
+2262,282,7,1/27/2024,Follow-up,Diabetes Clinic
+2263,352,13,5/20/2024,Emergency,Emergency
+2264,439,26,7/16/2024,Follow-up,Diabetes Clinic
+2265,91,14,8/17/2024,Routine Check,General
+2266,403,14,4/7/2025,Follow-up,Emergency
+2267,292,2,6/30/2025,Routine Check,General
+2268,452,11,8/15/2023,Follow-up,Diabetes Clinic
+2269,350,2,9/9/2024,Follow-up,Emergency
+2270,479,16,6/27/2025,Routine Check,General
+2271,132,25,4/23/2025,Follow-up,Emergency
+2272,276,16,3/7/2025,Follow-up,General
+2273,364,17,5/11/2025,Follow-up,General
+2274,160,7,8/27/2023,Follow-up,Diabetes Clinic
+2275,244,18,12/31/2024,Routine Check,General
+2276,236,18,4/4/2025,Emergency,General
+2277,431,5,8/29/2024,Emergency,General
+2278,415,19,7/7/2025,Follow-up,Diabetes Clinic
+2279,479,20,10/23/2023,Routine Check,General
+2280,139,25,7/12/2024,Routine Check,Emergency
+2281,179,27,5/19/2024,Follow-up,Diabetes Clinic
+2282,153,24,3/9/2025,Emergency,Diabetes Clinic
+2283,437,15,7/19/2024,Routine Check,Diabetes Clinic
+2284,284,13,10/25/2024,Routine Check,Emergency
+2285,420,21,1/22/2025,Routine Check,Emergency
+2286,446,26,6/22/2024,Follow-up,Emergency
+2287,372,6,4/12/2024,Routine Check,Diabetes Clinic
+2288,17,18,4/11/2025,Emergency,General
+2289,124,13,4/5/2024,Routine Check,General
+2290,427,17,9/19/2023,Routine Check,General
+2291,101,4,1/9/2025,Emergency,General
+2292,277,14,4/11/2024,Emergency,General
+2293,498,25,5/26/2025,Follow-up,Emergency
+2294,54,22,8/23/2023,Routine Check,General
+2295,82,23,12/28/2023,Emergency,Emergency
+2296,25,13,8/2/2024,Follow-up,Diabetes Clinic
+2297,373,23,9/4/2024,Follow-up,Emergency
+2298,262,4,3/18/2024,Emergency,Emergency
+2299,189,30,9/29/2023,Routine Check,Emergency
+2300,243,9,6/12/2025,Follow-up,Diabetes Clinic
+2301,325,23,7/2/2025,Routine Check,Diabetes Clinic
+2302,480,10,3/1/2025,Emergency,General
+2303,425,11,7/24/2025,Routine Check,Emergency
+2304,340,7,9/8/2024,Follow-up,Emergency
+2305,152,18,2/23/2024,Routine Check,General
+2306,391,7,5/2/2025,Follow-up,Diabetes Clinic
+2307,84,17,6/2/2025,Emergency,Diabetes Clinic
+2308,309,3,5/9/2025,Routine Check,Emergency
+2309,476,9,1/23/2025,Emergency,General
+2310,301,7,2/11/2024,Routine Check,General
+2311,326,15,5/24/2025,Emergency,Emergency
+2312,391,30,3/14/2024,Routine Check,General
+2313,264,2,1/22/2024,Follow-up,Emergency
+2314,78,14,2/9/2024,Emergency,Diabetes Clinic
+2315,393,9,3/2/2024,Follow-up,Diabetes Clinic
+2316,271,20,7/13/2024,Follow-up,General
+2317,38,30,2/7/2025,Emergency,Emergency
+2318,56,28,8/14/2023,Follow-up,General
+2319,213,2,9/6/2024,Emergency,Diabetes Clinic
+2320,382,16,8/26/2024,Routine Check,General
+2321,226,24,5/22/2025,Emergency,Emergency
+2322,10,30,6/3/2024,Routine Check,Diabetes Clinic
+2323,254,14,3/10/2025,Follow-up,Emergency
+2324,431,13,9/2/2023,Follow-up,General
+2325,175,14,8/7/2023,Routine Check,General
+2326,131,23,1/6/2025,Emergency,Emergency
+2327,24,3,1/4/2025,Routine Check,General
+2328,340,14,3/5/2025,Follow-up,Diabetes Clinic
+2329,416,28,2/11/2025,Follow-up,Diabetes Clinic
+2330,436,25,4/1/2025,Follow-up,General
+2331,388,3,8/20/2023,Follow-up,Emergency
+2332,492,21,1/18/2024,Emergency,Diabetes Clinic
+2333,288,12,1/20/2025,Follow-up,Emergency
+2334,332,2,8/1/2025,Routine Check,Diabetes Clinic
+2335,28,30,6/10/2024,Routine Check,General
+2336,248,12,5/7/2025,Emergency,Diabetes Clinic
+2337,159,20,6/3/2025,Follow-up,General
+2338,193,23,5/11/2024,Emergency,Emergency
+2339,200,29,3/13/2024,Routine Check,Diabetes Clinic
+2340,391,24,1/11/2024,Follow-up,Diabetes Clinic
+2341,112,10,10/29/2023,Routine Check,Diabetes Clinic
+2342,250,17,7/13/2025,Routine Check,General
+2343,353,9,6/22/2024,Routine Check,Diabetes Clinic
+2344,438,1,5/10/2025,Emergency,General
+2345,128,22,12/23/2024,Routine Check,General
+2346,233,12,5/17/2024,Emergency,General
+2347,161,17,6/2/2025,Follow-up,Emergency
+2348,265,5,12/24/2024,Follow-up,General
+2349,4,29,10/18/2023,Emergency,Diabetes Clinic
+2350,32,8,1/30/2025,Routine Check,General
+2351,10,12,8/15/2023,Routine Check,Emergency
+2352,438,30,2/15/2024,Emergency,Diabetes Clinic
+2353,366,28,2/28/2025,Routine Check,Diabetes Clinic
+2354,96,7,2/17/2024,Emergency,Emergency
+2355,283,14,4/29/2025,Follow-up,General
+2356,318,16,8/12/2023,Follow-up,Emergency
+2357,131,6,8/18/2024,Routine Check,Emergency
+2358,279,18,5/19/2024,Routine Check,Diabetes Clinic
+2359,198,6,6/26/2024,Follow-up,Emergency
+2360,469,2,7/16/2025,Follow-up,Diabetes Clinic
+2361,306,11,5/15/2024,Follow-up,General
+2362,366,24,8/21/2023,Emergency,Diabetes Clinic
+2363,248,27,12/14/2024,Emergency,Diabetes Clinic
+2364,404,10,10/19/2024,Follow-up,Emergency
+2365,1,14,7/9/2024,Emergency,Diabetes Clinic
+2366,358,13,4/9/2025,Follow-up,Diabetes Clinic
+2367,352,24,10/28/2023,Emergency,General
+2368,219,16,2/21/2024,Follow-up,Diabetes Clinic
+2369,464,18,12/13/2024,Follow-up,General
+2370,323,26,3/8/2024,Routine Check,Diabetes Clinic
+2371,378,22,5/2/2024,Emergency,General
+2372,361,16,12/18/2024,Follow-up,Emergency
+2373,226,26,10/14/2023,Emergency,General
+2374,90,14,3/2/2025,Emergency,Diabetes Clinic
+2375,211,11,12/6/2024,Routine Check,Diabetes Clinic
+2376,176,22,2/14/2025,Routine Check,Diabetes Clinic
+2377,432,5,8/2/2025,Follow-up,General
+2378,381,8,10/26/2024,Routine Check,Diabetes Clinic
+2379,269,1,5/13/2025,Emergency,Diabetes Clinic
+2380,405,26,2/12/2024,Emergency,Diabetes Clinic
+2381,324,21,9/15/2024,Routine Check,Diabetes Clinic
+2382,42,21,10/12/2023,Routine Check,Emergency
+2383,461,12,12/1/2023,Follow-up,General
+2384,259,21,3/6/2025,Routine Check,General
+2385,347,12,7/26/2025,Emergency,Diabetes Clinic
+2386,401,24,1/12/2025,Emergency,Emergency
+2387,194,11,1/7/2024,Emergency,Diabetes Clinic
+2388,177,27,9/11/2024,Follow-up,General
+2389,301,8,5/18/2024,Follow-up,Diabetes Clinic
+2390,27,3,12/4/2023,Emergency,Diabetes Clinic
+2391,304,9,4/12/2025,Routine Check,Diabetes Clinic
+2392,488,16,6/9/2024,Emergency,General
+2393,378,23,6/6/2025,Emergency,General
+2394,356,1,8/25/2024,Emergency,Diabetes Clinic
+2395,264,25,8/17/2024,Routine Check,General
+2396,197,18,3/4/2024,Routine Check,Diabetes Clinic
+2397,422,29,6/26/2024,Emergency,Diabetes Clinic
+2398,135,22,7/29/2024,Emergency,Diabetes Clinic
+2399,79,16,8/21/2023,Emergency,Diabetes Clinic
+2400,227,24,10/19/2023,Follow-up,Diabetes Clinic
+2401,51,5,6/29/2025,Follow-up,General
+2402,390,4,5/7/2024,Follow-up,Emergency
+2403,220,14,12/2/2024,Routine Check,General
+2404,291,9,7/5/2025,Routine Check,General
+2405,354,23,1/2/2025,Follow-up,Diabetes Clinic
+2406,106,26,3/27/2025,Follow-up,Emergency
+2407,489,28,12/14/2024,Routine Check,General
+2408,457,1,7/18/2025,Follow-up,Diabetes Clinic
+2409,482,10,9/12/2023,Emergency,General
+2410,152,14,9/22/2024,Emergency,Diabetes Clinic
+2411,390,18,10/25/2024,Emergency,General
+2412,119,19,2/9/2024,Emergency,General
+2413,148,5,9/10/2024,Follow-up,General
+2414,384,7,11/28/2024,Routine Check,Emergency
+2415,317,11,3/21/2025,Emergency,Diabetes Clinic
+2416,387,20,1/4/2025,Routine Check,Emergency
+2417,182,24,10/27/2024,Routine Check,General
+2418,169,16,2/6/2024,Emergency,General
+2419,64,26,4/24/2024,Follow-up,Diabetes Clinic
+2420,250,13,6/22/2025,Routine Check,General
+2421,12,10,3/22/2024,Emergency,General
+2422,362,27,12/8/2024,Emergency,Diabetes Clinic
+2423,429,29,7/14/2025,Follow-up,General
+2424,273,27,1/11/2024,Routine Check,General
+2425,140,10,6/8/2025,Routine Check,General
+2426,150,13,12/29/2024,Routine Check,General
+2427,130,18,12/10/2023,Follow-up,General
+2428,177,11,6/3/2024,Routine Check,Diabetes Clinic
+2429,168,22,4/20/2024,Follow-up,Diabetes Clinic
+2430,408,22,1/29/2024,Routine Check,Emergency
+2431,68,17,1/18/2024,Routine Check,General
+2432,459,15,10/5/2024,Follow-up,Diabetes Clinic
+2433,210,14,7/14/2025,Emergency,Diabetes Clinic
+2434,117,23,12/3/2023,Follow-up,Emergency
+2435,277,24,9/30/2024,Emergency,General
+2436,52,27,9/10/2023,Follow-up,Emergency
+2437,304,26,12/21/2023,Emergency,Diabetes Clinic
+2438,184,23,8/27/2024,Routine Check,Diabetes Clinic
+2439,160,12,8/16/2024,Emergency,Diabetes Clinic
+2440,358,3,5/17/2024,Follow-up,Diabetes Clinic
+2441,110,16,8/5/2023,Emergency,General
+2442,262,23,4/25/2024,Follow-up,Emergency
+2443,435,11,7/19/2025,Emergency,Emergency
+2444,47,2,1/11/2025,Follow-up,Diabetes Clinic
+2445,174,4,2/19/2025,Follow-up,General
+2446,196,7,4/13/2025,Emergency,General
+2447,224,30,11/19/2023,Routine Check,Diabetes Clinic
+2448,96,6,7/7/2024,Emergency,Emergency
+2449,168,18,3/2/2024,Emergency,General
+2450,386,12,9/5/2024,Follow-up,Emergency
+2451,146,1,8/12/2024,Routine Check,Diabetes Clinic
+2452,101,8,5/2/2025,Follow-up,Emergency
+2453,224,22,3/12/2025,Emergency,Diabetes Clinic
+2454,337,13,5/3/2024,Follow-up,Emergency
+2455,339,14,10/25/2023,Emergency,Emergency
+2456,354,4,2/4/2025,Follow-up,Diabetes Clinic
+2457,158,5,3/13/2025,Routine Check,Emergency
+2458,370,2,5/30/2024,Routine Check,Emergency
+2459,169,24,8/28/2023,Routine Check,General
+2460,158,17,10/15/2023,Emergency,Emergency
+2461,132,1,5/17/2025,Routine Check,Diabetes Clinic
+2462,111,25,11/21/2024,Emergency,Emergency
+2463,431,4,5/26/2024,Follow-up,General
+2464,185,9,3/14/2024,Emergency,Emergency
+2465,83,25,1/26/2025,Routine Check,Emergency
+2466,234,28,8/26/2023,Emergency,General
+2467,285,3,7/19/2025,Emergency,General
+2468,96,5,9/11/2023,Follow-up,Diabetes Clinic
+2469,374,4,5/12/2025,Follow-up,Diabetes Clinic
+2470,38,12,10/5/2024,Emergency,Diabetes Clinic
+2471,233,1,10/28/2023,Emergency,General
+2472,444,28,9/4/2024,Routine Check,Emergency
+2473,139,12,10/14/2023,Emergency,Emergency
+2474,181,11,7/26/2024,Follow-up,Diabetes Clinic
+2475,20,5,7/31/2025,Emergency,Emergency
+2476,25,18,10/22/2024,Routine Check,Diabetes Clinic
+2477,363,12,10/17/2023,Routine Check,General
+2478,331,2,4/21/2024,Routine Check,Diabetes Clinic
+2479,361,6,2/5/2024,Follow-up,Diabetes Clinic
+2480,84,20,3/8/2025,Emergency,General
+2481,156,15,1/12/2025,Routine Check,Emergency
+2482,18,23,6/30/2024,Emergency,Emergency
+2483,343,26,4/9/2024,Emergency,General
+2484,464,15,2/19/2024,Follow-up,Emergency
+2485,499,15,5/10/2024,Follow-up,Diabetes Clinic
+2486,87,1,7/31/2024,Routine Check,Diabetes Clinic
+2487,317,29,4/6/2024,Follow-up,General
+2488,115,14,11/11/2023,Follow-up,Diabetes Clinic
+2489,393,2,7/18/2025,Emergency,Diabetes Clinic
+2490,218,27,12/8/2024,Follow-up,Diabetes Clinic
+2491,246,14,11/19/2023,Routine Check,Diabetes Clinic
+2492,500,9,11/16/2023,Emergency,General
+2493,290,2,12/23/2023,Routine Check,Diabetes Clinic
+2494,148,10,1/28/2024,Emergency,Emergency
+2495,200,11,9/23/2024,Routine Check,General
+2496,231,8,8/31/2024,Follow-up,Diabetes Clinic
+2497,89,11,9/14/2024,Routine Check,Emergency
+2498,77,21,1/25/2025,Follow-up,General
+2499,65,5,12/9/2024,Routine Check,Diabetes Clinic
+2500,416,29,7/13/2025,Emergency,Diabetes Clinic
+2501,123,8,1/5/2025,Routine Check,General
+2502,480,24,8/10/2023,Follow-up,Diabetes Clinic
+2503,284,22,9/24/2023,Follow-up,Diabetes Clinic
+2504,423,14,3/25/2024,Emergency,General
+2505,283,5,8/4/2024,Routine Check,General
+2506,432,8,4/6/2025,Emergency,General
+2507,171,25,1/27/2025,Routine Check,General
+2508,452,20,5/15/2025,Routine Check,Emergency
+2509,427,30,6/14/2024,Routine Check,Diabetes Clinic
+2510,421,30,6/29/2025,Routine Check,General
+2511,381,17,6/16/2025,Emergency,Emergency
+2512,434,4,8/17/2023,Follow-up,Emergency
+2513,423,15,4/15/2024,Routine Check,Emergency
+2514,427,14,5/11/2024,Follow-up,Emergency
+2515,326,28,7/8/2025,Emergency,Diabetes Clinic
+2516,448,19,6/9/2024,Follow-up,Emergency
+2517,304,6,2/18/2025,Routine Check,Diabetes Clinic
+2518,31,8,6/22/2025,Emergency,General
+2519,257,24,8/28/2023,Routine Check,General
+2520,172,22,3/24/2025,Routine Check,General
+2521,423,20,12/8/2024,Follow-up,Diabetes Clinic
+2522,394,7,1/5/2024,Emergency,Emergency
+2523,256,16,4/24/2025,Follow-up,Emergency
+2524,164,19,1/16/2024,Emergency,General
+2525,353,20,5/3/2024,Follow-up,Diabetes Clinic
+2526,441,17,3/30/2025,Emergency,Emergency
+2527,265,19,6/23/2025,Follow-up,Emergency
+2528,402,18,2/15/2025,Routine Check,Diabetes Clinic
+2529,421,4,12/9/2023,Routine Check,Emergency
+2530,480,26,4/4/2024,Routine Check,Emergency
+2531,38,20,2/23/2025,Routine Check,Diabetes Clinic
+2532,412,18,1/6/2024,Follow-up,Emergency
+2533,294,23,5/22/2025,Emergency,General
+2534,48,17,4/29/2024,Routine Check,General
+2535,283,4,12/8/2024,Routine Check,Diabetes Clinic
+2536,116,9,12/9/2023,Emergency,Emergency
+2537,406,17,4/5/2025,Emergency,Emergency
+2538,153,16,10/5/2023,Emergency,Diabetes Clinic
+2539,67,24,12/31/2024,Emergency,Diabetes Clinic
+2540,142,19,11/25/2023,Routine Check,Diabetes Clinic
+2541,60,2,10/22/2024,Emergency,Emergency
+2542,99,5,11/4/2023,Follow-up,General
+2543,277,28,4/25/2025,Routine Check,Diabetes Clinic
+2544,2,23,6/9/2025,Follow-up,Diabetes Clinic
+2545,215,25,5/27/2024,Emergency,General
+2546,79,13,1/30/2024,Follow-up,General
+2547,3,7,9/8/2023,Emergency,General
+2548,439,8,10/16/2023,Emergency,Emergency
+2549,288,15,11/20/2023,Follow-up,General
+2550,417,7,11/25/2024,Follow-up,Diabetes Clinic
+2551,186,27,9/15/2023,Emergency,General
+2552,77,23,12/24/2023,Follow-up,Emergency
+2553,40,15,1/9/2025,Emergency,General
+2554,447,29,10/11/2023,Routine Check,Diabetes Clinic
+2555,395,15,10/7/2023,Follow-up,Emergency
+2556,176,21,8/14/2024,Emergency,Diabetes Clinic
+2557,300,30,11/21/2023,Emergency,Diabetes Clinic
+2558,164,14,12/4/2024,Routine Check,Emergency
+2559,323,14,6/7/2024,Routine Check,Emergency
+2560,237,23,12/15/2024,Emergency,General
+2561,248,20,3/16/2024,Emergency,Diabetes Clinic
+2562,83,29,2/27/2024,Emergency,Diabetes Clinic
+2563,298,21,3/14/2025,Follow-up,General
+2564,114,15,5/18/2024,Emergency,General
+2565,6,28,11/6/2023,Routine Check,Diabetes Clinic
+2566,414,16,5/7/2025,Emergency,Emergency
+2567,216,2,2/12/2024,Emergency,Emergency
+2568,50,5,10/21/2024,Follow-up,Diabetes Clinic
+2569,87,12,7/11/2025,Emergency,Diabetes Clinic
+2570,23,6,2/7/2025,Routine Check,Diabetes Clinic
+2571,230,12,11/4/2023,Routine Check,Emergency
+2572,439,5,2/27/2024,Follow-up,Emergency
+2573,73,4,2/13/2025,Follow-up,Emergency
+2574,211,9,12/7/2024,Emergency,General
+2575,204,2,2/24/2024,Routine Check,Emergency
+2576,487,17,4/10/2024,Emergency,Diabetes Clinic
+2577,115,11,10/5/2023,Routine Check,Diabetes Clinic
+2578,60,12,6/5/2024,Emergency,General
+2579,296,5,9/13/2023,Emergency,General
+2580,139,30,2/7/2024,Emergency,Diabetes Clinic
+2581,133,12,10/1/2024,Routine Check,Diabetes Clinic
+2582,4,5,12/2/2023,Follow-up,General
+2583,205,24,8/2/2025,Follow-up,Emergency
+2584,3,14,3/26/2025,Routine Check,Diabetes Clinic
+2585,304,9,12/28/2024,Follow-up,General
+2586,492,5,7/18/2025,Routine Check,General
+2587,208,8,8/12/2024,Routine Check,General
+2588,448,18,1/9/2024,Routine Check,Diabetes Clinic
+2589,23,11,3/13/2025,Follow-up,Diabetes Clinic
+2590,226,2,3/19/2024,Routine Check,Emergency
+2591,275,18,5/8/2024,Routine Check,Emergency
+2592,399,27,1/30/2025,Routine Check,Diabetes Clinic
+2593,432,17,6/8/2024,Emergency,Diabetes Clinic
+2594,202,6,2/18/2024,Emergency,General
+2595,493,13,9/19/2023,Routine Check,Diabetes Clinic
+2596,15,10,1/11/2024,Follow-up,Emergency
+2597,7,1,7/22/2024,Emergency,Emergency
+2598,155,13,9/10/2023,Emergency,Diabetes Clinic
+2599,33,25,1/17/2024,Follow-up,Diabetes Clinic
+2600,302,27,4/2/2025,Follow-up,Emergency
+2601,231,7,2/7/2024,Follow-up,General
+2602,324,17,1/11/2024,Emergency,General
+2603,110,14,1/8/2024,Routine Check,Emergency
+2604,46,2,4/17/2024,Emergency,Emergency
+2605,407,6,9/6/2024,Routine Check,General
+2606,246,14,11/2/2023,Follow-up,Diabetes Clinic
+2607,87,3,6/15/2024,Routine Check,Diabetes Clinic
+2608,366,10,8/3/2024,Follow-up,General
+2609,90,10,7/5/2025,Routine Check,Emergency
+2610,225,6,6/2/2025,Emergency,Emergency
+2611,203,30,10/25/2023,Follow-up,Diabetes Clinic
+2612,475,27,2/20/2024,Routine Check,Diabetes Clinic
+2613,206,3,1/22/2024,Follow-up,General
+2614,178,24,8/31/2023,Follow-up,Emergency
+2615,226,2,11/25/2023,Emergency,General
+2616,131,4,11/13/2024,Follow-up,Diabetes Clinic
+2617,306,21,11/22/2024,Emergency,General
+2618,29,8,1/16/2025,Emergency,General
+2619,40,26,2/22/2025,Emergency,Emergency
+2620,61,2,8/29/2024,Follow-up,Emergency
+2621,454,10,8/15/2023,Emergency,Diabetes Clinic
+2622,104,26,12/25/2023,Emergency,Diabetes Clinic
+2623,119,10,4/9/2025,Follow-up,Emergency
+2624,455,1,2/2/2024,Emergency,Emergency
+2625,262,8,9/23/2023,Routine Check,General
+2626,34,4,3/4/2024,Follow-up,Diabetes Clinic
+2627,248,25,2/13/2024,Emergency,Emergency
+2628,343,14,8/28/2024,Emergency,Emergency
+2629,402,18,3/27/2025,Emergency,General
+2630,337,12,2/8/2025,Routine Check,General
+2631,368,17,8/10/2024,Emergency,General
+2632,86,15,10/25/2023,Emergency,Emergency
+2633,256,25,4/3/2024,Routine Check,Diabetes Clinic
+2634,481,10,8/11/2024,Follow-up,Diabetes Clinic
+2635,64,18,2/18/2025,Routine Check,Emergency
+2636,288,22,4/1/2024,Emergency,Diabetes Clinic
+2637,458,4,5/12/2024,Emergency,General
+2638,20,10,12/15/2024,Emergency,General
+2639,23,27,6/13/2025,Routine Check,Diabetes Clinic
+2640,294,24,7/11/2025,Emergency,Diabetes Clinic
+2641,238,14,10/18/2023,Emergency,Diabetes Clinic
+2642,494,19,4/1/2024,Routine Check,Diabetes Clinic
+2643,294,1,12/6/2024,Emergency,General
+2644,54,28,4/13/2025,Emergency,General
+2645,6,11,12/1/2024,Emergency,Diabetes Clinic
+2646,372,10,8/2/2024,Routine Check,General
+2647,374,30,5/23/2024,Routine Check,General
+2648,274,16,8/11/2023,Emergency,General
+2649,490,26,8/31/2024,Emergency,Emergency
+2650,114,26,4/12/2025,Follow-up,Diabetes Clinic
+2651,159,26,6/15/2024,Emergency,Emergency
+2652,336,6,11/28/2024,Routine Check,Diabetes Clinic
+2653,262,1,4/16/2024,Follow-up,General
+2654,50,7,8/7/2023,Routine Check,Diabetes Clinic
+2655,169,24,9/19/2024,Follow-up,Emergency
+2656,276,24,11/9/2023,Routine Check,General
+2657,72,30,8/22/2024,Emergency,General
+2658,32,3,11/4/2023,Follow-up,General
+2659,330,11,7/24/2025,Emergency,Diabetes Clinic
+2660,71,16,11/26/2024,Emergency,General
+2661,473,22,10/9/2023,Follow-up,Diabetes Clinic
+2662,103,11,3/26/2024,Emergency,Emergency
+2663,354,14,7/6/2025,Routine Check,Diabetes Clinic
+2664,234,7,8/28/2024,Emergency,Diabetes Clinic
+2665,89,1,7/24/2025,Routine Check,Emergency
+2666,390,3,12/20/2023,Follow-up,Diabetes Clinic
+2667,159,20,1/30/2024,Routine Check,General
+2668,316,17,11/14/2023,Routine Check,Diabetes Clinic
+2669,269,16,5/15/2025,Follow-up,Emergency
+2670,174,5,10/8/2024,Emergency,General
+2671,443,24,7/13/2024,Routine Check,Diabetes Clinic
+2672,6,15,11/3/2023,Routine Check,Emergency
+2673,167,14,8/16/2023,Routine Check,Emergency
+2674,135,5,11/15/2023,Routine Check,General
+2675,255,27,2/3/2024,Emergency,Emergency
+2676,104,13,3/3/2025,Routine Check,General
+2677,417,20,10/6/2023,Emergency,Emergency
+2678,481,8,9/22/2024,Emergency,Emergency
+2679,382,29,3/30/2025,Emergency,Diabetes Clinic
+2680,355,3,2/14/2025,Routine Check,General
+2681,281,8,10/18/2024,Routine Check,Emergency
+2682,157,15,7/14/2024,Routine Check,Emergency
+2683,105,30,12/15/2023,Routine Check,Emergency
+2684,5,12,3/5/2025,Follow-up,Emergency
+2685,315,2,10/19/2024,Follow-up,Diabetes Clinic
+2686,426,12,2/19/2024,Routine Check,Emergency
+2687,42,29,5/21/2024,Emergency,Diabetes Clinic
+2688,210,20,7/24/2024,Emergency,Diabetes Clinic
+2689,498,27,8/20/2023,Follow-up,Diabetes Clinic
+2690,214,16,12/21/2024,Follow-up,Emergency
+2691,185,16,1/11/2024,Emergency,Diabetes Clinic
+2692,220,3,12/9/2024,Follow-up,Emergency
+2693,192,5,1/1/2025,Routine Check,Diabetes Clinic
+2694,304,13,9/26/2024,Emergency,Diabetes Clinic
+2695,36,26,12/4/2023,Emergency,Diabetes Clinic
+2696,157,29,4/25/2024,Follow-up,Emergency
+2697,260,1,12/25/2023,Routine Check,Emergency
+2698,129,8,8/29/2024,Routine Check,Diabetes Clinic
+2699,50,22,1/19/2024,Routine Check,Emergency
+2700,265,25,8/25/2023,Routine Check,Diabetes Clinic
+2701,473,7,12/18/2024,Follow-up,General
+2702,493,13,11/1/2024,Emergency,Diabetes Clinic
+2703,226,3,1/21/2024,Follow-up,General
+2704,474,13,2/19/2025,Follow-up,Emergency
+2705,299,20,12/18/2024,Routine Check,Diabetes Clinic
+2706,356,1,5/21/2024,Emergency,Diabetes Clinic
+2707,203,18,7/15/2025,Follow-up,Diabetes Clinic
+2708,326,6,11/11/2023,Follow-up,Emergency
+2709,9,7,8/10/2023,Follow-up,Diabetes Clinic
+2710,239,11,10/29/2023,Follow-up,Emergency
+2711,426,23,4/24/2024,Follow-up,Emergency
+2712,455,15,7/30/2024,Emergency,General
+2713,10,29,3/27/2024,Emergency,Emergency
+2714,270,18,9/25/2023,Emergency,Emergency
+2715,380,30,1/7/2025,Emergency,Emergency
+2716,474,25,10/22/2024,Emergency,General
+2717,401,13,8/17/2024,Routine Check,Emergency
+2718,266,2,6/1/2024,Routine Check,Diabetes Clinic
+2719,100,22,11/16/2024,Follow-up,General
+2720,371,25,10/13/2024,Emergency,Diabetes Clinic
+2721,253,13,1/9/2025,Emergency,Emergency
+2722,92,12,12/17/2023,Follow-up,General
+2723,351,6,7/21/2025,Routine Check,Emergency
+2724,240,13,12/1/2023,Emergency,General
+2725,465,9,6/1/2025,Emergency,Diabetes Clinic
+2726,463,19,8/6/2024,Routine Check,Emergency
+2727,104,26,10/24/2024,Emergency,General
+2728,499,14,6/24/2025,Follow-up,Emergency
+2729,6,4,4/4/2024,Follow-up,Diabetes Clinic
+2730,233,25,7/28/2024,Emergency,General
+2731,115,6,6/19/2025,Follow-up,General
+2732,345,4,1/5/2024,Routine Check,Diabetes Clinic
+2733,221,15,7/17/2024,Routine Check,General
+2734,189,21,2/22/2025,Emergency,General
+2735,105,22,1/3/2024,Emergency,Diabetes Clinic
+2736,18,9,7/30/2025,Follow-up,Emergency
+2737,72,12,2/16/2025,Follow-up,General
+2738,490,28,4/1/2024,Routine Check,General
+2739,8,22,2/11/2025,Follow-up,Emergency
+2740,45,29,2/21/2024,Emergency,Diabetes Clinic
+2741,63,6,7/11/2025,Routine Check,Diabetes Clinic
+2742,408,29,7/29/2025,Follow-up,Emergency
+2743,444,1,1/19/2024,Emergency,General
+2744,313,22,5/4/2025,Emergency,Emergency
+2745,315,18,5/6/2024,Routine Check,Diabetes Clinic
+2746,143,10,10/31/2024,Emergency,Emergency
+2747,145,29,11/15/2024,Follow-up,Emergency
+2748,473,24,5/13/2025,Emergency,Diabetes Clinic
+2749,114,10,6/10/2025,Follow-up,Emergency
+2750,204,27,8/17/2023,Follow-up,Diabetes Clinic
+2751,230,29,10/30/2024,Emergency,Emergency
+2752,187,22,11/25/2024,Emergency,General
+2753,101,18,2/10/2025,Routine Check,Diabetes Clinic
+2754,128,26,12/21/2023,Follow-up,Diabetes Clinic
+2755,169,30,7/3/2024,Emergency,Emergency
+2756,480,12,10/5/2023,Follow-up,Emergency
+2757,358,18,4/28/2024,Routine Check,General
+2758,372,19,11/4/2024,Routine Check,Emergency
+2759,9,5,4/21/2025,Follow-up,General
+2760,264,30,4/14/2025,Emergency,Diabetes Clinic
+2761,70,30,8/14/2024,Routine Check,Emergency
+2762,361,6,10/15/2023,Emergency,General
+2763,13,22,7/2/2025,Routine Check,Diabetes Clinic
+2764,399,11,9/19/2024,Follow-up,Emergency
+2765,289,14,1/5/2025,Routine Check,Diabetes Clinic
+2766,341,22,11/8/2023,Emergency,Emergency
+2767,20,15,10/26/2024,Emergency,Diabetes Clinic
+2768,280,19,8/14/2024,Routine Check,General
+2769,103,25,9/5/2024,Follow-up,Emergency
+2770,223,11,10/5/2024,Routine Check,Emergency
+2771,212,22,12/30/2024,Emergency,Emergency
+2772,418,21,5/30/2024,Emergency,Diabetes Clinic
+2773,438,13,8/1/2025,Emergency,Diabetes Clinic
+2774,64,21,4/18/2025,Emergency,General
+2775,252,11,1/18/2025,Emergency,Diabetes Clinic
+2776,85,2,4/9/2024,Routine Check,Diabetes Clinic
+2777,46,18,8/1/2024,Routine Check,Diabetes Clinic
+2778,68,1,7/25/2025,Emergency,Emergency
+2779,131,25,11/29/2023,Routine Check,General
+2780,346,30,4/21/2024,Emergency,Emergency
+2781,100,11,4/17/2025,Routine Check,General
+2782,354,22,2/6/2025,Follow-up,Diabetes Clinic
+2783,334,14,9/11/2023,Emergency,Emergency
+2784,78,5,10/7/2024,Follow-up,Diabetes Clinic
+2785,228,15,9/7/2024,Emergency,Emergency
+2786,392,8,7/20/2024,Emergency,Diabetes Clinic
+2787,67,4,3/22/2024,Follow-up,Diabetes Clinic
+2788,178,23,9/13/2023,Routine Check,General
+2789,28,21,6/1/2024,Follow-up,Emergency
+2790,484,25,10/1/2024,Routine Check,General
+2791,92,27,2/10/2024,Emergency,Diabetes Clinic
+2792,19,10,2/21/2024,Emergency,General
+2793,407,2,6/26/2025,Routine Check,Diabetes Clinic
+2794,20,2,1/13/2024,Follow-up,General
+2795,22,11,5/8/2025,Emergency,Emergency
+2796,117,25,7/4/2025,Routine Check,General
+2797,14,24,10/14/2023,Follow-up,General
+2798,300,25,7/2/2025,Follow-up,Emergency
+2799,426,12,12/12/2024,Routine Check,Emergency
+2800,272,25,8/5/2024,Follow-up,Emergency
+2801,435,7,7/9/2025,Emergency,Emergency
+2802,28,30,1/23/2025,Emergency,Diabetes Clinic
+2803,214,21,12/26/2023,Routine Check,General
+2804,142,18,5/3/2025,Follow-up,Emergency
+2805,226,4,10/23/2023,Emergency,Diabetes Clinic
+2806,41,12,2/14/2024,Emergency,Diabetes Clinic
+2807,392,14,12/10/2023,Emergency,Emergency
+2808,201,4,9/12/2024,Emergency,Diabetes Clinic
+2809,258,23,1/10/2025,Follow-up,Diabetes Clinic
+2810,454,4,8/18/2023,Routine Check,Diabetes Clinic
+2811,242,14,9/14/2024,Emergency,Emergency
+2812,239,4,2/19/2024,Follow-up,Emergency
+2813,438,14,3/9/2025,Emergency,General
+2814,128,11,11/4/2023,Routine Check,General
+2815,427,8,8/28/2023,Routine Check,Emergency
+2816,408,9,11/14/2023,Emergency,Emergency
+2817,201,21,5/5/2025,Emergency,Emergency
+2818,327,11,6/20/2025,Follow-up,Diabetes Clinic
+2819,329,23,8/8/2024,Routine Check,General
+2820,236,10,11/4/2023,Emergency,Diabetes Clinic
+2821,443,21,11/8/2024,Routine Check,General
+2822,243,11,11/20/2023,Follow-up,General
+2823,412,27,6/22/2024,Routine Check,Emergency
+2824,235,16,6/9/2024,Follow-up,General
+2825,441,17,1/9/2024,Emergency,Diabetes Clinic
+2826,22,29,3/12/2024,Follow-up,General
+2827,208,19,10/11/2024,Routine Check,Diabetes Clinic
+2828,224,4,7/28/2024,Routine Check,General
+2829,472,12,1/12/2024,Emergency,General
+2830,372,5,1/28/2025,Follow-up,Diabetes Clinic
+2831,128,28,6/19/2025,Routine Check,Diabetes Clinic
+2832,181,13,5/25/2025,Follow-up,Emergency
+2833,303,1,9/27/2023,Routine Check,Diabetes Clinic
+2834,374,28,11/7/2024,Routine Check,Emergency
+2835,299,26,2/13/2024,Follow-up,Diabetes Clinic
+2836,412,26,3/3/2024,Routine Check,General
+2837,255,25,3/16/2024,Routine Check,Emergency
+2838,96,19,1/24/2025,Follow-up,General
+2839,328,19,6/11/2025,Emergency,Emergency
+2840,68,17,10/21/2023,Emergency,General
+2841,31,28,11/1/2024,Routine Check,Diabetes Clinic
+2842,498,6,7/17/2024,Emergency,General
+2843,113,20,9/9/2023,Follow-up,Emergency
+2844,448,8,5/26/2025,Routine Check,Emergency
+2845,156,14,2/19/2025,Follow-up,General
+2846,245,25,4/29/2025,Emergency,Emergency
+2847,272,17,8/17/2023,Emergency,Emergency
+2848,247,17,10/23/2024,Follow-up,Diabetes Clinic
+2849,437,17,7/9/2024,Emergency,Diabetes Clinic
+2850,250,23,9/18/2023,Follow-up,Diabetes Clinic
+2851,398,28,12/7/2024,Routine Check,Diabetes Clinic
+2852,348,1,9/2/2024,Follow-up,Emergency
+2853,322,8,10/12/2023,Emergency,General
+2854,116,30,5/12/2024,Follow-up,Diabetes Clinic
+2855,437,28,5/5/2024,Follow-up,Diabetes Clinic
+2856,401,26,9/9/2024,Follow-up,General
+2857,314,30,1/14/2024,Emergency,General
+2858,10,13,10/17/2024,Emergency,Emergency
+2859,326,2,6/17/2024,Routine Check,General
+2860,77,12,6/28/2024,Emergency,General
+2861,108,16,4/12/2025,Emergency,General
+2862,373,26,8/23/2024,Emergency,General
+2863,340,30,9/20/2023,Emergency,Diabetes Clinic
+2864,225,17,5/10/2025,Emergency,General
+2865,379,30,5/1/2025,Emergency,General
+2866,303,11,8/8/2023,Follow-up,General
+2867,127,29,3/10/2025,Emergency,Diabetes Clinic
+2868,99,30,1/3/2024,Follow-up,Emergency
+2869,137,22,7/30/2025,Emergency,General
+2870,454,4,1/31/2025,Emergency,General
+2871,318,30,9/4/2024,Follow-up,Diabetes Clinic
+2872,493,14,7/28/2025,Follow-up,Diabetes Clinic
+2873,326,19,8/7/2024,Emergency,General
+2874,43,4,6/26/2024,Emergency,Emergency
+2875,28,15,5/18/2025,Routine Check,General
+2876,403,6,2/23/2024,Emergency,Diabetes Clinic
+2877,263,2,9/11/2023,Routine Check,General
+2878,448,7,5/18/2025,Emergency,Emergency
+2879,163,8,9/11/2023,Follow-up,Emergency
+2880,134,27,12/12/2023,Follow-up,Emergency
+2881,87,12,4/20/2024,Emergency,General
+2882,167,7,10/12/2024,Follow-up,Diabetes Clinic
+2883,450,8,1/19/2024,Follow-up,Emergency
+2884,219,3,8/13/2024,Follow-up,General
+2885,381,7,7/12/2024,Follow-up,Diabetes Clinic
+2886,177,21,12/25/2024,Follow-up,Diabetes Clinic
+2887,266,1,12/3/2023,Emergency,General
+2888,463,15,12/7/2023,Emergency,Emergency
+2889,454,20,12/31/2024,Routine Check,Emergency
+2890,390,18,2/17/2024,Emergency,Diabetes Clinic
+2891,236,2,7/9/2025,Follow-up,General
+2892,439,20,7/17/2024,Routine Check,Emergency
+2893,140,23,2/7/2025,Emergency,General
+2894,108,6,6/18/2025,Routine Check,General
+2895,436,21,8/29/2024,Follow-up,General
+2896,481,17,12/18/2023,Follow-up,Diabetes Clinic
+2897,163,27,8/19/2023,Routine Check,General
+2898,175,14,10/22/2024,Follow-up,General
+2899,496,29,2/18/2025,Emergency,General
+2900,208,25,1/16/2025,Emergency,General
+2901,355,21,4/8/2024,Follow-up,Diabetes Clinic
+2902,55,20,4/27/2024,Emergency,Diabetes Clinic
+2903,132,26,12/20/2023,Routine Check,Emergency
+2904,477,10,7/3/2024,Routine Check,Diabetes Clinic
+2905,300,6,10/22/2024,Emergency,Emergency
+2906,266,5,4/23/2025,Emergency,Emergency
+2907,225,5,1/8/2024,Emergency,Emergency
+2908,377,29,9/27/2023,Follow-up,Emergency
+2909,114,9,6/17/2025,Routine Check,Emergency
+2910,224,15,7/21/2025,Routine Check,Emergency
+2911,177,15,7/25/2025,Emergency,General
+2912,65,5,9/8/2024,Follow-up,General
+2913,44,12,5/22/2024,Emergency,Diabetes Clinic
+2914,452,6,1/15/2024,Follow-up,Emergency
+2915,235,15,1/2/2025,Emergency,Emergency
+2916,301,27,5/14/2024,Routine Check,Emergency
+2917,219,27,12/22/2023,Follow-up,Diabetes Clinic
+2918,266,25,3/10/2025,Routine Check,Emergency
+2919,319,13,2/27/2024,Emergency,General
+2920,178,10,3/3/2024,Follow-up,Emergency
+2921,439,26,6/15/2024,Follow-up,Diabetes Clinic
+2922,217,16,8/22/2024,Routine Check,Diabetes Clinic
+2923,201,7,8/26/2024,Follow-up,Diabetes Clinic
+2924,379,17,10/17/2023,Emergency,Emergency
+2925,437,3,1/18/2024,Routine Check,Diabetes Clinic
+2926,103,1,10/25/2024,Routine Check,Emergency
+2927,315,8,5/14/2024,Emergency,Diabetes Clinic
+2928,38,5,8/10/2024,Emergency,Emergency
+2929,484,30,12/29/2023,Follow-up,Emergency
+2930,430,26,2/7/2025,Follow-up,Emergency
+2931,39,24,5/12/2025,Follow-up,General
+2932,149,24,1/21/2025,Emergency,Emergency
+2933,179,23,6/2/2025,Follow-up,Diabetes Clinic
+2934,394,27,4/14/2024,Emergency,Diabetes Clinic
+2935,185,18,8/9/2024,Routine Check,Diabetes Clinic
+2936,358,10,7/30/2024,Routine Check,Diabetes Clinic
+2937,15,9,6/26/2025,Follow-up,General
+2938,119,6,2/11/2024,Routine Check,General
+2939,19,8,10/15/2024,Routine Check,General
+2940,105,13,3/5/2025,Follow-up,Diabetes Clinic
+2941,355,15,4/1/2025,Follow-up,Diabetes Clinic
+2942,468,20,1/6/2024,Follow-up,Emergency
+2943,437,18,8/3/2024,Routine Check,Diabetes Clinic
+2944,122,2,4/16/2025,Emergency,Emergency
+2945,112,29,10/4/2024,Emergency,Emergency
+2946,157,10,8/17/2023,Routine Check,Diabetes Clinic
+2947,59,7,9/1/2023,Follow-up,General
+2948,285,13,12/17/2023,Follow-up,Emergency
+2949,491,4,1/2/2024,Emergency,Diabetes Clinic
+2950,30,13,7/16/2025,Routine Check,Diabetes Clinic
+2951,411,19,5/1/2025,Follow-up,Diabetes Clinic
+2952,214,29,8/11/2024,Routine Check,Emergency
+2953,15,9,8/12/2023,Routine Check,Emergency
+2954,430,6,11/27/2024,Follow-up,Diabetes Clinic
+2955,466,15,7/9/2025,Routine Check,General
+2956,352,8,5/26/2024,Routine Check,General
+2957,57,24,10/29/2024,Routine Check,Emergency
+2958,101,23,3/17/2025,Emergency,Emergency
+2959,214,20,9/25/2023,Follow-up,Emergency
+2960,206,5,6/23/2024,Routine Check,General
+2961,469,23,2/20/2024,Routine Check,Emergency
+2962,220,25,10/27/2024,Follow-up,Emergency
+2963,330,19,3/21/2025,Routine Check,General
+2964,68,24,6/4/2024,Routine Check,General
+2965,428,25,9/13/2024,Emergency,Emergency
+2966,277,14,9/7/2023,Routine Check,Diabetes Clinic
+2967,416,19,3/3/2025,Follow-up,Diabetes Clinic
+2968,498,3,12/3/2023,Follow-up,Emergency
+2969,339,2,10/7/2024,Routine Check,Diabetes Clinic
+2970,494,9,5/18/2025,Routine Check,Emergency
+2971,32,30,4/17/2025,Follow-up,General
+2972,65,10,12/12/2024,Follow-up,General
+2973,91,13,10/1/2023,Emergency,Emergency
+2974,452,12,9/4/2024,Emergency,Emergency
+2975,437,27,8/27/2024,Routine Check,General
+2976,442,30,12/28/2024,Routine Check,General
+2977,423,29,8/18/2023,Emergency,Emergency
+2978,344,17,1/4/2024,Routine Check,General
+2979,473,5,5/14/2025,Routine Check,General
+2980,66,7,9/20/2024,Emergency,General
+2981,323,23,9/11/2023,Routine Check,General
+2982,234,30,4/14/2024,Emergency,Diabetes Clinic
+2983,113,3,8/23/2024,Follow-up,General
+2984,348,14,4/18/2025,Routine Check,Diabetes Clinic
+2985,139,15,6/8/2024,Follow-up,General
+2986,17,22,11/30/2024,Follow-up,General
+2987,142,8,9/1/2024,Emergency,General
+2988,43,19,8/26/2024,Follow-up,Diabetes Clinic
+2989,410,11,3/3/2025,Routine Check,Emergency
+2990,193,3,11/5/2024,Emergency,General
+2991,125,26,3/8/2024,Emergency,General
+2992,283,20,11/6/2023,Routine Check,Diabetes Clinic
+2993,376,22,5/10/2025,Follow-up,Diabetes Clinic
+2994,33,29,4/10/2024,Routine Check,Emergency
+2995,110,12,12/5/2024,Emergency,Emergency
+2996,338,13,2/6/2024,Follow-up,General
+2997,488,5,4/27/2024,Emergency,Emergency
+2998,43,20,6/20/2024,Follow-up,Emergency
+2999,397,16,3/31/2025,Follow-up,General
+3000,471,9,7/22/2024,Follow-up,Diabetes Clinic
